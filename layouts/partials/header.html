@@ -1,24 +1,21 @@
-<header class="site-header">
-  <a class="brand" href="{{ "" | relURL }}" aria-label="Beranda">
-    {{ with site.Params.logo }}
-      <img class="brand-img" src="{{ . | relURL }}" alt="">
-    {{ else }}
-      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 13c3-3 5 3 8 0s5 3 8 0 3 1 4 0M6 19c3-3 5 3 8 0s5 3 8 0 3 1 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-    {{ end }}
-    {{ if ne site.Params.showLogoText false }}<span>{{ site.Params.logoText | default site.Title }}</span>{{ end }}
-  </a>
-  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka menu">
-  <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></label>
-  <nav class="site-nav" aria-label="Menu utama">
-    <ul>
-      <li><a href="{{ "" | relURL }}"{{ if .IsHome }} class="active"{{ end }}>Beranda</a></li>
-      {{ $current := . }}
-      {{ range site.Menus.main }}
-        {{ if ne .Name "Kontak" }}
-        <li><a href="{{ .URL }}"{{ if or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }} class="active"{{ end }}>{{ .Name }}</a></li>
-        {{ end }}
-      {{ end }}
-    </ul>
-    <a class="btn btn-dark" href="{{ "contact/" | relURL }}">Hubungi Saya</a>
+{{- /*
+  Filter lensa untuk efek Liquid Glass (hanya aktif di Chrome/Edge, lewat class "lens").
+  Memakai peta PNG statis, jadi jauh lebih ringan daripada feTurbulence.
+  Mau mematikan efek lensa? Hapus kata "lens" di class <nav> di bawah.
+*/ -}}
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="lg-lens" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feImage href="data:image/png;base64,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" x="0" y="0" width="100%" height="100%" preserveAspectRatio="none" result="map"/>
+    <feDisplacementMap in="SourceGraphic" in2="map" scale="30" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+<header class="pill-nav-wrap">
+  <nav class="pill-nav lens" aria-label="Main navigation">
+    <a href="{{ site.Home.RelPermalink }}" class="pill-link{{ if .IsHome }} active{{ end }}">Home</a>
+    <a href="{{ "projects/" | relURL }}" class="pill-link{{ if in .RelPermalink "/projects/" }} active{{ end }}">Projects</a>
+    <a href="{{ "experience/" | relURL }}" class="pill-link{{ if in .RelPermalink "/experience/" }} active{{ end }}">Experience</a>
+    <a href="{{ "about/" | relURL }}" class="pill-link{{ if in .RelPermalink "/about/" }} active{{ end }}">About</a>
+    <a href="{{ "blog/" | relURL }}" class="pill-link{{ if in .RelPermalink "/blog/" }} active{{ end }}">Blog</a>
+    <a href="{{ "contact/" | relURL }}" class="pill-link{{ if in .RelPermalink "/contact/" }} active{{ end }}">Contact</a>
   </nav>
 </header>
