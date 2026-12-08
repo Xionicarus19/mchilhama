@@ -23,7 +23,7 @@
       if (!over) d.classList.remove('is-clamped');
       btn.addEventListener('click', function () {
         var open = d.classList.toggle('is-clamped') === false;
-        btn.textContent = open ? 'lebih sedikit' : 'selengkapnya';
+        btn.textContent = open ? 'see less' : 'see more';
       });
     });
   }
@@ -50,7 +50,7 @@
 
     function slug(t) {
       return (t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
-        .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'pengalaman-baru';
+        .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'new-experience';
     }
     function q2(v) { return '"' + String(v).replace(/\\/g, '\\\\').replace(/"/g, '\\"') + '"'; }
 
@@ -101,7 +101,7 @@
     });
     copy.addEventListener('click', function () {
       var md = build();
-      var done = function () { copy.textContent = 'Tersalin!'; setTimeout(function () { copy.textContent = 'Salin teks'; }, 1600); };
+      var done = function () { copy.textContent = 'Copied!'; setTimeout(function () { copy.textContent = 'Copy text'; }, 1600); };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(md).then(done, function () {});
       else done();
     });

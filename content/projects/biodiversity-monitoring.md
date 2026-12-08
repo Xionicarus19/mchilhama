@@ -1,21 +1,21 @@
 ---
 title: "Biodiversity Monitoring & Baseline Assessment"
 weight: 1
-category: "Biodiversitas"
+category: "Biodiversity"
 icon: leaf
 image: "images/proyek/survei-biodiversitas.jpg"
-labels: ["Survei Lapangan", "Identifikasi Spesies", "Laporan"]
-summary: "Inventarisasi flora-fauna, identifikasi spesies, penilaian kondisi ekologi, dan penyusunan laporan monitoring."
+labels: ["Field Surveys", "Species Identification", "Reports"]
+summary: "Flora-fauna inventories, species identification, ecological condition assessment, and monitoring reports."
 ---
 
-## Gambaran umum
+## Overview
 
-(Isi dengan latar belakang dan tujuan proyek ini.)
+(Add the background and goals of this project.)
 
-## Peran saya
+## My Role
 
-(Isi dengan tugas dan tanggung jawabmu di proyek ini.)
+(Add your tasks and responsibilities in this project.)
 
-## Hasil
+## Results
 
-(Isi dengan hasil atau capaian yang bisa ditunjukkan.)
+(Add the results or achievements you can show.)

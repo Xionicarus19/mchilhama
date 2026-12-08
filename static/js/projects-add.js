@@ -36,7 +36,7 @@
 
     function slug(t) {
       return (t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
-        .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'proyek-baru';
+        .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'new-project';
     }
     function q2(v) { return '"' + String(v).replace(/\\/g, '\\\\').replace(/"/g, '\\"') + '"'; }
 
@@ -46,15 +46,15 @@
       var img = f.image.value.trim();
       if (img && img.indexOf('/') < 0) img = 'images/proyek/' + img;
       var md = '---\n' +
-        'title: ' + q2(f.title.value.trim() || 'Judul Proyek') + '\n' +
+        'title: ' + q2(f.title.value.trim() || 'Project Title') + '\n' +
         'weight: ' + (parseInt(f.weight.value, 10) || 10) + '\n' +
         'category: ' + q2(f.category.value.trim()) + '\n' +
         'icon: ' + f.icon.value + '\n' +
         'image: ' + q2(img) + '\n' +
         'labels: [' + labels.map(q2).join(', ') + ']\n' +
         'summary: ' + q2(f.summary.value.trim()) + '\n' +
-        '---\n\n## Gambaran umum\n\n(Isi dengan latar belakang dan tujuan proyek ini.)\n\n' +
-        '## Peran saya\n\n(Isi dengan tugas dan tanggung jawabmu.)\n\n## Hasil\n\n(Isi dengan hasil atau capaian.)\n';
+        '---\n\n## Overview\n\n(Add the background and goals of this project.)\n\n' +
+        '## My Role\n\n(Add your tasks and responsibilities.)\n\n## Results\n\n(Add the results or achievements.)\n';
       var name = slug(f.title.value);
       gh.href = 'https://github.com/' + repo + '/new/' + branch +
         '?filename=' + encodeURIComponent('content/projects/' + name + '.md') +
@@ -91,7 +91,7 @@
     });
     copy.addEventListener('click', function () {
       var md = build();
-      var done = function () { copy.textContent = 'Tersalin!'; setTimeout(function () { copy.textContent = 'Salin teks'; }, 1600); };
+      var done = function () { copy.textContent = 'Copied!'; setTimeout(function () { copy.textContent = 'Copy text'; }, 1600); };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(md).then(done, function () {});
       else done();
     });

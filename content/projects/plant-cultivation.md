@@ -1,21 +1,21 @@
 ---
 title: "Plant Cultivation & Scientific Communication"
 weight: 5
-category: "Konservasi"
+category: "Conservation"
 icon: sprout
 image: "images/proyek/konservasi.jpg"
-labels: ["Botani", "Konservasi", "Edukasi"]
-summary: "Pemeliharaan dan perbanyakan tanaman, dokumentasi koleksi, serta publikasi ilmiah dan komunikasi untuk audiens pelajar."
+labels: ["Botany", "Conservation", "Education"]
+summary: "Plant maintenance and propagation, collection documentation, plus scientific publication and communication for student audiences."
 ---
 
-## Gambaran umum
+## Overview
 
-(Isi dengan latar belakang dan tujuan proyek ini.)
+(Add the background and goals of this project.)
 
-## Peran saya
+## My Role
 
-(Isi dengan tugas dan tanggung jawabmu di proyek ini.)
+(Add your tasks and responsibilities in this project.)
 
-## Hasil
+## Results
 
-(Isi dengan hasil atau capaian yang bisa ditunjukkan.)
+(Add the results or achievements you can show.)

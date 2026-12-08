@@ -1,7 +1,7 @@
 /* Footer halaman dalam. Warna mengikuti variabel tema (ocean.css). */
 .site-footer.sf2 {
   padding: 28px 0;
-  border-top: 1px solid rgba(127, 211, 242, 0.14);
+  border-top: 0;
   background: var(--abyss, #02111f);
   font-size: 0.85rem;
   color: var(--muted, #9fb9cb);

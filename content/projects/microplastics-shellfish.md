@@ -1,21 +1,21 @@
 ---
 title: "Characteristics of Microplastics in Consumed Shellfish"
 weight: 2
-category: "Riset"
+category: "Research"
 icon: flask
 image: "images/proyek/mikroplastik.jpg"
-labels: ["Mikroplastik", "FTIR", "EDI"]
-summary: "Analisis karakteristik mikroplastik dan perbandingan EDI pada kerang konsumsi di Kenjeran dan Balekambang."
+labels: ["Microplastics", "FTIR", "EDI"]
+summary: "Analysis of microplastic characteristics and EDI comparison in consumed shellfish from Kenjeran and Balekambang."
 ---
 
-## Gambaran umum
+## Overview
 
-(Isi dengan latar belakang dan tujuan proyek ini.)
+(Add the background and goals of this project.)
 
-## Peran saya
+## My Role
 
-(Isi dengan tugas dan tanggung jawabmu di proyek ini.)
+(Add your tasks and responsibilities in this project.)
 
-## Hasil
+## Results
 
-(Isi dengan hasil atau capaian yang bisa ditunjukkan.)
+(Add the results or achievements you can show.)

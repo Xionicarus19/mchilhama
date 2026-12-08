@@ -8,9 +8,9 @@
   <div class="hero-center">
     <figure class="hero-photo{{ if eq site.Params.heroPhotoStyle "cutout" }} cutout{{ end }}">
       {{ with site.Params.heroPhoto }}
-        <img src="{{ . | relURL }}" alt="Foto {{ site.Params.heroName }}" fetchpriority="high">
+        <img src="{{ . | relURL }}" alt="Photo of {{ site.Params.heroName }}" fetchpriority="high">
       {{ else }}
-        <svg class="placeholder" viewBox="0 0 120 160" role="img" aria-label="Tempat foto"><circle cx="60" cy="62" r="26" fill="currentColor"/><path d="M8 160c0-36 24-58 52-58s52 22 52 58z" fill="currentColor"/></svg>
+        <svg class="placeholder" viewBox="0 0 120 160" role="img" aria-label="Photo placeholder"><circle cx="60" cy="62" r="26" fill="currentColor"/><path d="M8 160c0-36 24-58 52-58s52 22 52 58z" fill="currentColor"/></svg>
       {{ end }}
     </figure>
     {{ $name := site.Params.heroName }}
@@ -29,13 +29,13 @@
 <section class="section">
   <div class="wrap">
     <p class="kicker">Blog</p>
-    <h2>Tulisan terbaru</h2>
+    <h2>Latest posts</h2>
     <div class="cards">
       {{ range first 3 $posts }}
       <a class="card" href="{{ .RelPermalink }}">
         <h3>{{ .Title }}</h3>
         <p class="muted">{{ time.Format "2 January 2006" .Date }}</p>
-        <span class="more">Baca &rarr;</span>
+        <span class="more">Read &rarr;</span>
       </a>
       {{ end }}
     </div>

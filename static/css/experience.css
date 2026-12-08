@@ -11,7 +11,7 @@
 .xp svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .xp [hidden] { display: none !important; }
 
-.xp-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; padding-bottom: 26px; border-bottom: 1px solid var(--xp-line); }
+.xp-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; padding-bottom: 26px; }
 .xp-kicker { margin: 0 0 10px; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--xp-accent); }
 .xp-title { margin: 0 0 14px; font-size: clamp(2rem, 4.6vw, 2.8rem); line-height: 1.1; letter-spacing: -0.02em; color: #fff; }
 .xp-lead { margin: 0; max-width: 56ch; line-height: 1.7; color: var(--xp-muted); }
@@ -38,7 +38,7 @@
 
 .xp-gtitle { margin: 34px 0 0; font-size: 1.3rem; color: #fff; }
 .xp-list { margin: 0; padding: 0; list-style: none; }
-.xp-item { position: relative; display: flex; align-items: flex-start; gap: 18px; padding: 26px 0; border-bottom: 1px solid var(--xp-line); }
+.xp-item { position: relative; display: flex; align-items: flex-start; gap: 18px; padding: 26px 0; }
 .xp-list > .xp-item:last-child { border-bottom: 0; }
 
 .xp-logo { position: relative; flex: 0 0 56px; width: 56px; height: 56px; overflow: hidden; border-radius: 6px; background: #fff; }

@@ -1,21 +1,190 @@
-{{- /*
-  Filter lensa untuk efek Liquid Glass (hanya aktif di Chrome/Edge, lewat class "lens").
-  Memakai peta PNG statis, jadi jauh lebih ringan daripada feTurbulence.
-  Mau mematikan efek lensa? Hapus kata "lens" di class <nav> di bawah.
-*/ -}}
+{{- /* Navbar Liquid Glass, rata kanan. Semua CSS ada di file ini.
+  Efek lensa (pembiasan tepi) hanya aktif di Chrome/Edge; browser lain memakai kaca blur biasa. */ -}}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <filter id="lg-lens" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
     <feImage href="data:image/png;base64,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" x="0" y="0" width="100%" height="100%" preserveAspectRatio="none" result="map"/>
     <feDisplacementMap in="SourceGraphic" in2="map" scale="30" xChannelSelector="R" yChannelSelector="G"/>
   </filter>
 </svg>
-<header class="pill-nav-wrap">
-  <nav class="pill-nav lens" aria-label="Main navigation">
-    <a href="{{ site.Home.RelPermalink }}" class="pill-link{{ if .IsHome }} active{{ end }}">Home</a>
-    <a href="{{ "projects/" | relURL }}" class="pill-link{{ if in .RelPermalink "/projects/" }} active{{ end }}">Projects</a>
-    <a href="{{ "experience/" | relURL }}" class="pill-link{{ if in .RelPermalink "/experience/" }} active{{ end }}">Experience</a>
-    <a href="{{ "about/" | relURL }}" class="pill-link{{ if in .RelPermalink "/about/" }} active{{ end }}">About</a>
-    <a href="{{ "blog/" | relURL }}" class="pill-link{{ if in .RelPermalink "/blog/" }} active{{ end }}">Blog</a>
-    <a href="{{ "contact/" | relURL }}" class="pill-link{{ if in .RelPermalink "/contact/" }} active{{ end }}">Contact</a>
+<style>
+  .site-nav-wrap {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: flex-end;     /* rata kanan */
+    padding: 16px clamp(16px, 4vw, 56px);
+    pointer-events: none;
+  }
+  .site-nav-min {
+    pointer-events: auto;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    padding: 5px;
+    max-width: 100%;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0));
+    -webkit-backdrop-filter: blur(1.5px);
+    backdrop-filter: blur(1.5px);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.35),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.08),
+      0 6px 24px rgba(0, 0, 0, 0.10);
+  }
+  /* efek lensa, hanya Chrome/Edge (class ditambah skrip di bawah) */
+  .lg-lens-ok .site-nav-min {
+    -webkit-backdrop-filter: url(#lg-lens);
+    backdrop-filter: url(#lg-lens);
+  }
+  /* kilau di sisi atas */
+  .site-nav-min::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0) 40%);
+    pointer-events: none;
+  }
+  .site-nav-min a {
+    position: relative;
+    padding: 7px 15px;
+    border-radius: 999px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.85rem;
+    font-weight: 400;
+    line-height: 1.4;
+    text-decoration: none;
+    white-space: nowrap;
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
+    transition: color 0.2s, background 0.2s, box-shadow 0.2s;
+  }
+  .site-nav-min a:hover { color: #fff; background: rgba(255, 255, 255, 0.07); }
+  .site-nav-min a.active {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.10);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.30);
+  }
+  .site-nav-min a:focus-visible { outline: 2px solid rgba(255, 255, 255, 0.7); outline-offset: 2px; }
+  @media (max-width: 600px) {
+    .site-nav-wrap { padding-top: 12px; }
+    .site-nav-min { overflow-x: auto; scrollbar-width: none; }
+    .site-nav-min::-webkit-scrollbar { display: none; }
+    .site-nav-min a { padding: 6px 11px; font-size: 0.78rem; }
+  }
+</style>
+<script>
+  if (/Chrome\//.test(navigator.userAgent) && !/Firefox\//.test(navigator.userAgent)) {
+    document.documentElement.classList.add("lg-lens-ok");
+  }
+</script>
+<style id="seamless-bg">
+  /* ===== Latar menyatu: satu lautan tanpa batas antar section =====
+     Semua section dibuat transparan, lalu satu latar tetap (fixed) di belakangnya.
+     Gambar hero dan kontak memudar lewat mask, bukan lewat warna padat. */
+  html { background: #02111f; }
+  body { background: transparent; }
+
+  /* latar lautan yang tetap + sedikit parallax saat menggulir */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+    background:
+      radial-gradient(60vmax 42vmax at 14% calc(18% - var(--sy, 0) * 0.03px), rgba(10, 90, 140, 0.32), transparent 70%),
+      radial-gradient(52vmax 40vmax at 90% calc(64% - var(--sy, 0) * 0.05px), rgba(7, 64, 106, 0.40), transparent 70%),
+      radial-gradient(48vmax 30vmax at 42% calc(108% - var(--sy, 0) * 0.02px), rgba(46, 196, 241, 0.08), transparent 70%),
+      linear-gradient(180deg, #04233b 0%, #031a2d 45%, #02111f 100%);
+  }
+  /* butiran halus supaya gradasi tidak terlihat berpita (banding) */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+
+  /* hero: gambar memudar halus ke latar, tanpa tepi */
+  body .hero.has-bg { background: none; }
+  body .hero.has-bg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(180deg, rgba(2, 17, 31, calc(var(--hero-dim, 0.3) * .75)) 0%, rgba(2, 17, 31, var(--hero-dim, 0.3)) 55%, rgba(2, 17, 31, calc(var(--hero-dim, 0.3) + .3)) 100%),
+      var(--hero-bg) center / cover no-repeat;
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 58%, rgba(0,0,0,.88) 66%, rgba(0,0,0,.68) 74%, rgba(0,0,0,.44) 82%, rgba(0,0,0,.2) 90%, rgba(0,0,0,.06) 96%, transparent 100%);
+            mask-image: linear-gradient(180deg, #000 0%, #000 58%, rgba(0,0,0,.88) 66%, rgba(0,0,0,.68) 74%, rgba(0,0,0,.44) 82%, rgba(0,0,0,.2) 90%, rgba(0,0,0,.06) 96%, transparent 100%);
+  }
+  body .hero.has-bg::after { display: none; }
+
+  /* kontak: foto memudar di atas dan bawah */
+  body .ct { background: none; isolation: isolate; padding: 120px 0 104px; }
+  body .ct::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    height: auto;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      linear-gradient(180deg, rgba(2, 17, 31, 0.6) 0%, rgba(2, 17, 31, 0.82) 100%),
+      var(--ct-bg, linear-gradient(135deg, #0a4f7c, #04233b)) center / cover no-repeat;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgba(0,0,0,.12) 8%, rgba(0,0,0,.4) 16%, rgba(0,0,0,.75) 26%, #000 38%, #000 66%, rgba(0,0,0,.75) 78%, rgba(0,0,0,.4) 87%, rgba(0,0,0,.12) 94%, transparent 100%);
+            mask-image: linear-gradient(180deg, transparent 0%, rgba(0,0,0,.12) 8%, rgba(0,0,0,.4) 16%, rgba(0,0,0,.75) 26%, #000 38%, #000 66%, rgba(0,0,0,.75) 78%, rgba(0,0,0,.4) 87%, rgba(0,0,0,.12) 94%, transparent 100%);
+  }
+  @media (max-width: 760px) { body .ct { padding: 84px 0 72px; } }
+
+  /* footer dan header halaman dalam: tanpa garis dan tanpa warna padat */
+  body .site-footer,
+  body .site-footer.sf,
+  body .site-footer.sf2 { background: transparent; border-top: 0; }
+  /* pengaman: hapus garis, bayangan, dan latar padat di semua section beranda,
+     apa pun isi file CSS lain (home-sections.css, ocean.css, dst.) */
+  body main > section:not(.hero),
+  body .hs,
+  body .hs + .hs,
+  body .section {
+    border: 0 !important;
+    box-shadow: none !important;
+    background: none !important;
+    outline: 0;
+  }
+  body .hs::before,
+  body .hs::after { content: none !important; }
+  body main hr { display: none; }
+  body .page-head,
+  body .section-alt,
+  body .ab-hero,
+  body .bl-hero:not([style]) { background: none; }
+</style>
+<script>
+  /* menggeser sedikit cahaya latar saat menggulir (efek kedalaman) */
+  (function () {
+    var root = document.documentElement, ticking = false;
+    function update() { ticking = false; root.style.setProperty("--sy", Math.round(window.scrollY)); }
+    window.addEventListener("scroll", function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    update();
+  })();
+</script>
+<header class="site-nav-wrap">
+  <nav class="site-nav-min" aria-label="Main navigation">
+    <a href="{{ site.Home.RelPermalink }}"{{ if .IsHome }} class="active" aria-current="page"{{ end }}>Home</a>
+    <a href="{{ "projects/" | relURL }}"{{ if in .RelPermalink "/projects/" }} class="active" aria-current="page"{{ end }}>Projects</a>
+    <a href="{{ "experience/" | relURL }}"{{ if in .RelPermalink "/experience/" }} class="active" aria-current="page"{{ end }}>Experience</a>
+    <a href="{{ "about/" | relURL }}"{{ if in .RelPermalink "/about/" }} class="active" aria-current="page"{{ end }}>About</a>
+    <a href="{{ "blog/" | relURL }}"{{ if in .RelPermalink "/blog/" }} class="active" aria-current="page"{{ end }}>Blog</a>
+    <a href="{{ "contact/" | relURL }}"{{ if in .RelPermalink "/contact/" }} class="active" aria-current="page"{{ end }}>Contact</a>
   </nav>
 </header>

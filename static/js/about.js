@@ -21,7 +21,7 @@
     var open = false;
     function apply() {
       items.forEach(function (li, i) { li.hidden = !open && i >= show; });
-      btn.textContent = open ? 'Tampilkan lebih sedikit' : 'Lihat semua sertifikat (' + items.length + ')';
+      btn.textContent = open ? 'Show less' : 'View all certificates (' + items.length + ')';
     }
     btn.hidden = false;
     btn.addEventListener('click', function () { open = !open; apply(); });
@@ -53,7 +53,7 @@
 
     function slug(t) {
       return (t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
-        .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'sertifikat-baru';
+        .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'new-certificate';
     }
     function q2(v) { return '"' + String(v).replace(/\\/g, '\\\\').replace(/"/g, '\\"') + '"'; }
 
@@ -62,7 +62,7 @@
       var img = f.image.value.trim();
       if (img && img.indexOf('/') < 0) img = 'images/sertifikat/' + img;
       var md = '---\n' +
-        'title: ' + q2(f.title.value.trim() || 'Nama Sertifikat') + '\n' +
+        'title: ' + q2(f.title.value.trim() || 'Certificate Name') + '\n' +
         'issuer: ' + q2(f.issuer.value.trim()) + '\n' +
         'date: ' + (f.date.value ? f.date.value + '-01' : '') + '\n' +
         'image: ' + q2(img) + '\n' +
@@ -98,7 +98,7 @@
     });
     copy.addEventListener('click', function () {
       var md = build();
-      var done = function () { copy.textContent = 'Tersalin!'; setTimeout(function () { copy.textContent = 'Salin teks'; }, 1600); };
+      var done = function () { copy.textContent = 'Copied!'; setTimeout(function () { copy.textContent = 'Copy text'; }, 1600); };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(md).then(done, function () {});
       else done();
     });

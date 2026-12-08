@@ -1,8 +1,8 @@
 ---
-title: "Artikel Pertama"
+title: "First Article"
 date: 2026-10-09
-categories: ["Ekologi & Lingkungan"]
+categories: ["Ecology & Environment"]
 draft: false
 ---
 
-Tulis artikel pertamamu di sini. Kategori yang disarankan: Ekologi & Lingkungan, Tips Marketing/E-commerce, Catatan Penerjemahan, Komunikasi Sains.
+Write your first article here. Suggested categories: Ecology & Environment, Marketing/E-commerce Tips, Translation Notes, Science Communication.

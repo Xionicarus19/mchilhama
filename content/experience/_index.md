@@ -1,10 +1,10 @@
 ---
-title: "Pengalaman"
-heading: "Pengalaman Kerja"
-lead: "Berikut adalah pengalaman profesional saya di berbagai bidang, dari lingkungan, riset, hingga digital marketing."
-# Urutan kelompok (opsional). Isi "group" di tiap entri; yang tidak ada di sini tampil setelahnya.
-groups: ["Pengalaman"]
-# Halaman entri hanya dipakai sebagai data, tidak dibuat halaman sendiri.
+title: "Experience"
+heading: "Work Experience"
+lead: "My professional experience across several fields, from the environment and research to digital marketing."
+# Group order (optional). Set "group" on each entry; groups not listed here appear afterwards.
+groups: ["Experience"]
+# Entry pages are used as data only; no individual pages are generated.
 cascade:
   - target:
       kind: page

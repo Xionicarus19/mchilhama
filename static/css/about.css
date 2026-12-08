@@ -8,7 +8,7 @@
 }
 .ab svg, .ab-hero svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
-.ab-hero { padding: 64px 0 40px; background: radial-gradient(900px 320px at 90% 0, rgba(46, 196, 241, 0.08), transparent 70%), linear-gradient(180deg, var(--deep, #04233b), var(--abyss, #02111f)); }
+.ab-hero { padding: 64px 0 40px; background: linear-gradient(180deg, var(--abyss, #02111f) 0%, #031c31 40%, var(--abyss, #02111f) 100%); }
 .ab-hero__in { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; }
 .ab-kicker { margin: 0 0 8px; font-size: 0.95rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ab-accent); }
 .ab-title { margin: 0 0 12px; font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.05; letter-spacing: -0.02em; color: #fff; }
@@ -18,12 +18,12 @@
 .ab-quote::after { content: ""; display: block; width: 40px; height: 2px; margin-left: auto; background: var(--ab-accent); }
 
 .ab { padding: 40px 0 96px; color: var(--ab-text); }
-.ab-grid { display: grid; grid-template-columns: 280px 1px minmax(0, 1fr); gap: 0 48px; align-items: start; }
-.ab-rule { align-self: stretch; background: var(--ab-accent); opacity: 0.55; }
+.ab-grid { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 0 72px; align-items: start; }
+.ab-rule { display: none; }
 
 .ab-photo { width: 224px; height: 224px; margin: 0 auto 28px; overflow: hidden; border: 3px solid var(--ab-accent); border-radius: 50%; background: rgba(6, 36, 62, 0.8); box-shadow: 0 0 36px rgba(46, 196, 241, 0.3); }
 .ab-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
-.ab-facts { margin: 0; padding: 0 0 22px; list-style: none; border-bottom: 1px solid var(--ab-line); }
+.ab-facts { margin: 0; padding: 0 0 22px; list-style: none; }
 .ab-facts li { display: flex; align-items: center; gap: 14px; margin: 0 0 14px; font-size: 0.95rem; }
 .ab-facts li:last-child { margin: 0; }
 .ab-facts strong { font-size: 1.1rem; font-weight: 600; color: #fff; }
@@ -38,7 +38,7 @@
 .ab-note { margin: 0; padding: 26px 24px; border: 1px solid var(--ab-line); border-radius: 14px; background: rgba(6, 36, 62, 0.55); font-size: 0.92rem; line-height: 2; color: var(--ab-text); }
 
 .ab-block { padding-bottom: 36px; }
-.ab-block--line { padding-top: 36px; border-top: 1px solid var(--ab-line); }
+.ab-block--line { padding-top: 36px; }
 .ab-h { display: flex; align-items: center; gap: 18px; margin: 0 0 24px; font-size: 1.6rem; font-weight: 700; color: #fff; }
 .ab-h__ico { display: inline-grid; flex: none; width: 38px; height: 38px; color: var(--ab-accent); }
 .ab-h__ico svg { width: 100%; height: 100%; stroke-width: 1.6; }

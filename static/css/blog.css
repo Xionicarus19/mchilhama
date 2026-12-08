@@ -10,7 +10,7 @@
 .bl svg, .bl-hero svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .bl [hidden] { display: none !important; }
 
-.bl-hero { padding: 56px 0 40px; background: var(--bl-banner, none) right center / cover no-repeat, linear-gradient(180deg, var(--deep, #04233b), var(--abyss, #02111f)); }
+.bl-hero { padding: 56px 0 40px; background: var(--bl-banner, none) right center / cover no-repeat, linear-gradient(180deg, var(--abyss, #02111f) 0%, #031c31 40%, var(--abyss, #02111f) 100%); }
 .bl-hero__in { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
 .bl-kicker { margin: 0 0 8px; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--bl-accent); }
 .bl-title { margin: 0 0 18px; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; letter-spacing: -0.02em; color: #fff; }

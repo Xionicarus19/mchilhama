@@ -1,9 +1,9 @@
 ---
-title: "Sertifikat"
-heading: "Sertifikat Terbaru"
-# Jumlah sertifikat yang langsung tampil; sisanya di balik tombol "Lihat semua"
+title: "Certificates"
+heading: "Latest Certificates"
+# Number of certificates shown right away; the rest sit behind the "View all" button
 show: 4
-# Entri sertifikat hanya dipakai sebagai data (tidak dibuat halaman sendiri).
+# Certificate entries are used as data only (no individual pages are generated).
 cascade:
   - target:
       kind: page

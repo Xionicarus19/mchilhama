@@ -1,13 +1,13 @@
 baseURL = "https://xionicarus19.github.io/mchilhama/"
-languageCode = "id-ID"
-defaultContentLanguage = "id"
+languageCode = "en-US"
+defaultContentLanguage = "en"
 title = "Ilham"
 
 [pagination]
   pagerSize = 10
 
 [params]
-  description = "Biolog yang menjembatani sains, data, dan komunikasi digital"
+  description = "A biologist bridging science, data, and digital communication"
   # Nama di hero beranda (dianimasikan per huruf). heroRole dipakai untuk judul tab browser.
   heroName = "Moch Ilham Abdillah"
   # Foto di depan nama. Taruh file di static/images/ lalu isi, misalnya "images/foto.jpg"
@@ -35,15 +35,15 @@ title = "Ilham"
 
 [menu]
   [[menu.main]]
-    name = "Karya"
+    name = "Projects"
     pageRef = "projects"
     weight = 1
   [[menu.main]]
-    name = "Pengalaman"
+    name = "Experience"
     pageRef = "experience"
     weight = 2
   [[menu.main]]
-    name = "Tentang"
+    name = "About"
     pageRef = "about"
     weight = 3
   [[menu.main]]
@@ -51,6 +51,6 @@ title = "Ilham"
     pageRef = "blog"
     weight = 4
   [[menu.main]]
-    name = "Kontak"
+    name = "Contact"
     pageRef = "contact"
     weight = 5

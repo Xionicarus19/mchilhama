@@ -1,23 +1,23 @@
 ---
-title: "Desain Materi & Presentasi"
+title: "Material & Presentation Design"
 date: 2026-10-09
 weight: 4
-summary: "Poster, brosur, video, modul praktikum, sertifikat, dan desain materi kuliah."
+summary: "Posters, brochures, videos, practicum modules, certificates, and lecture material design."
 draft: false
 ---
 
-## Ringkasan
+## Summary
 
-Desain materi visual untuk edukasi dan publikasi, terutama dengan Canva.
+Visual material design for education and publication, mainly with Canva.
 
-## Yang saya kerjakan
+## What I Did
 
-- Poster dan brosur
-- Video
-- Modul praktikum
-- Sertifikat
-- Desain materi presentasi kuliah (course material presentation design)
+- Posters and brochures
+- Videos
+- Practicum modules
+- Certificates
+- Course material presentation design
 
-## Contoh karya (isi bertahap)
+## Sample Work (to be added)
 
-[tambahkan screenshot slide, poster, atau modul beserta penjelasan singkat]
+[add screenshots of slides, posters, or modules with a short explanation]

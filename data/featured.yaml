@@ -1,32 +1,32 @@
-# Proyek Pilihan di beranda (tampil 3 per baris).
-# image : foto di atas kartu, rasio 16:10 (mis. 1200x750). Taruh di static/images/proyek/.
-#         Kosong atau file tidak ada = latar gradasi biru.
-# link  : opsional, halaman detail (mis. "projects/ekologi-biodiversitas/"). Kosong = kartu tidak bisa diklik.
-# icon  : lihat daftar di data/skills.yaml
+# Featured Projects on the home page (3 per row).
+# image : photo on top of the card, 16:10 ratio (e.g. 1200x750). Put it in static/images/proyek/.
+#         Empty or missing file = blue gradient background.
+# link  : optional detail page (e.g. "projects/ekologi-biodiversitas/"). Empty = card is not clickable.
+# icon  : see the list in data/skills.yaml
 items:
-  - title: "Survei Biodiversitas Hutan Lindung Nek Bindang"
+  - title: "Biodiversity Survey of the Nek Bindang Protected Forest"
     icon: leaf
     role: "Biodiversity Surveyor"
     org: "PT. Antam Tbk"
-    desc: "Inventarisasi flora-fauna, analisis habitat, dan penyusunan laporan ekologi di area IUPHHK PT. Antam Tbk UBPE Tayan."
-    tags: ["Biodiversitas", "Ekologi", "GIS"]
+    desc: "Flora-fauna inventory, habitat analysis, and ecological reporting in the IUPHHK area of PT. Antam Tbk UBPE Tayan."
+    tags: ["Biodiversity", "Ecology", "GIS"]
     image: "images/proyek/survei-biodiversitas.jpg"
     link: "projects/ekologi-biodiversitas/"
 
-  - title: "Karakteristik Mikroplastik & EDI pada Kerang Konsumsi"
+  - title: "Microplastic Characteristics & EDI in Consumed Shellfish"
     icon: file-text
-    role: "Peneliti"
-    org: "Skripsi"
-    desc: "Analisis karakteristik mikroplastik dan perbandingan nilai EDI pada kerang di Selat Madura dan Pantai Selatan Jawa Timur."
-    tags: ["Mikroplastik", "FTIR", "EDI"]
+    role: "Researcher"
+    org: "Undergraduate Thesis"
+    desc: "Analysis of microplastic characteristics and comparison of EDI values in shellfish from the Madura Strait and the southern coast of East Java."
+    tags: ["Microplastics", "FTIR", "EDI"]
     image: "images/proyek/mikroplastik.jpg"
     link: ""
 
-  - title: "Digital Marketing Keripik Tempe Cap 3 Putra"
+  - title: "Digital Marketing for Keripik Tempe Cap 3 Putra"
     icon: megaphone
     role: "Digital Marketer"
-    org: "Proyek Mandiri"
-    desc: "Strategi funnel, konten, iklan, SEO, dan e-commerce untuk meningkatkan brand awareness dan penjualan."
+    org: "Independent Project"
+    desc: "Funnel strategy, content, ads, SEO, and e-commerce to boost brand awareness and sales."
     tags: ["Social Media", "SEO", "E-commerce"]
     image: "images/proyek/digital-marketing.jpg"
     link: "projects/marketing-ecommerce/"

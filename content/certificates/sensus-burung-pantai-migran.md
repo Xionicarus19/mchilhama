@@ -1,5 +1,5 @@
 ---
-title: "Sensus Burung Pantai Migran"
+title: "Migratory Shorebird Census"
 issuer: ""
 # date: 2025-01-01
 image: ""

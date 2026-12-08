@@ -1,21 +1,21 @@
 ---
 title: "Biology Laboratory & Practicum Modules"
 weight: 4
-category: "Laboratorium"
+category: "Laboratory"
 icon: flask-round
 image: "images/proyek/laboratorium.jpg"
-labels: ["Sistematika Tumbuhan", "Ekologi", "Oseanografi"]
-summary: "Penyusunan modul praktikum, pendampingan praktikum, identifikasi spesimen, dan pembimbingan laporan ilmiah."
+labels: ["Plant Systematics", "Ecology", "Oceanography"]
+summary: "Practicum module writing, lab session mentoring, specimen identification, and scientific report guidance."
 ---
 
-## Gambaran umum
+## Overview
 
-(Isi dengan latar belakang dan tujuan proyek ini.)
+(Add the background and goals of this project.)
 
-## Peran saya
+## My Role
 
-(Isi dengan tugas dan tanggung jawabmu di proyek ini.)
+(Add your tasks and responsibilities in this project.)
 
-## Hasil
+## Results
 
-(Isi dengan hasil atau capaian yang bisa ditunjukkan.)
+(Add the results or achievements you can show.)

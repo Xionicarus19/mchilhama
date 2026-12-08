@@ -1,21 +1,21 @@
 ---
-title: "Penerjemahan"
+title: "Translation"
 date: 2026-10-09
 weight: 3
-summary: "Penerjemahan buku dan dokumen."
+summary: "Book and document translation."
 draft: false
 ---
 
-## Ringkasan
+## Summary
 
-Penerjemahan buku dengan menjaga makna dan gaya bahasa asli.
+Book translation that preserves the meaning and style of the original.
 
-## Detail proyek (isi bertahap)
+## Project Details (to be added)
 
-- **Judul dan genre:** [isi]
-- **Pasangan bahasa:** [isi, misalnya Inggris ke Indonesia]
-- **Peran:** [isi: penerjemah / penyunting]
-- **Durasi dan volume:** [isi]
-- **Tools:** [isi]
+- **Title and genre:** [add]
+- **Language pair:** [add, e.g. English to Indonesian]
+- **Role:** [add: translator / editor]
+- **Duration and volume:** [add]
+- **Tools:** [add]
 
-> Catatan: tampilkan hanya cuplikan pendek, atau pastikan ada izin dari penerbit.
+> Note: show only short excerpts, or make sure you have the publisher's permission.

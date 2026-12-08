@@ -1,23 +1,23 @@
 ---
-title: "Entri Data"
+title: "Data Entry"
 date: 2026-10-09
 weight: 5
-summary: "Pengelolaan data survei dan database publikasi."
+summary: "Survey data management and publication databases."
 draft: false
 ---
 
-## Ringkasan
+## Summary
 
-Pengelolaan dan input data yang rapi, konsisten, dan siap dianalisis.
+Tidy, consistent data management and entry, ready for analysis.
 
-## Yang saya kerjakan
+## What I Did
 
-- Pengelolaan data survei
-- Database publikasi Biological Opus Fair (BOF)
+- Survey data management
+- Biological Opus Fair (BOF) publication database
 
-## Detail (isi bertahap)
+## Details (to be added)
 
-- **Jenis data:** [isi]
-- **Volume:** [isi]
-- **Alat:** [isi, misalnya Excel / Google Sheets]
-- **Hasil:** [isi]
+- **Data type:** [add]
+- **Volume:** [add]
+- **Tools:** [add, e.g. Excel / Google Sheets]
+- **Results:** [add]

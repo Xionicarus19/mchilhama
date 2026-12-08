@@ -1,43 +1,43 @@
 ---
-title: "Tentang Saya"
+title: "About Me"
 layout: "about"
 date: 2026-10-09
 draft: false
 
 # Header
 heading: "Moch. Ilham Abdillah"
-roles: "Biologi • Data • Digital Marketing"
-quote: "Dari alam, data, dan strategi, untuk dampak yang lebih besar."
+roles: "Biology • Data • Digital Marketing"
+quote: "From nature, data, and strategy, toward greater impact."
 
-# Kolom kiri
-photo: "images/fotoku.png"       # taruh di static/images/ (kosong = foto beranda)
+# Left column
+photo: "images/fotoku.png"       # put it in static/images/ (empty = home photo)
 name: "Moch. Ilham Abdillah"
-education: "S1 Biologi"
+education: "B.Sc. in Biology"
 location: "Kediri, Indonesia"
-note: "Mencintai keanekaragaman hayati, memahami data, dan memanfaatkan teknologi untuk solusi yang berkelanjutan."
+note: "Passionate about biodiversity, fluent in data, and using technology for sustainable solutions."
 
-# Chip keahlian (ikon: lihat layouts/partials/icon.html)
+# Skill chips (icons: see layouts/partials/icon.html)
 skills:
-  - { name: "Biodiversitas & Ekologi", icon: "leaf" }
-  - { name: "Identifikasi Flora-Fauna", icon: "file-search" }
-  - { name: "Survei Lapangan", icon: "map-pin" }
-  - { name: "Analisis Data", icon: "chart" }
-  - { name: "Laboratorium", icon: "flask" }
-  - { name: "Konservasi Tanaman", icon: "sprout" }
-  - { name: "Digital Marketing & Marketplace", icon: "megaphone" }
+  - { name: "Biodiversity & Ecology", icon: "leaf" }
+  - { name: "Flora-Fauna Identification", icon: "file-search" }
+  - { name: "Field Surveys", icon: "map-pin" }
+  - { name: "Data Analysis", icon: "chart" }
+  - { name: "Laboratory Work", icon: "flask" }
+  - { name: "Plant Conservation", icon: "sprout" }
+  - { name: "Digital Marketing & Marketplaces", icon: "megaphone" }
 
-# Blok tambahan di bawah sertifikat (boleh dihapus / ditambah). Sertifikat sendiri ada di content/certificates/
+# Extra blocks below the certificates (can be removed or extended). Certificates live in content/certificates/
 details:
-  - title: "Pendidikan"
-    items: ["S1 Biologi, Institut Teknologi Sepuluh Nopember (2021-2025)", "SMAN 4 Kediri, IPA"]
-  - title: "Penghargaan"
-    items: ["Best Staff of Department Entrepreneurship (dua periode)"]
-  - title: "Bahasa"
-    items: ["Indonesia", "Jawa", "Inggris (limited working)", "Jepang (dasar)"]
+  - title: "Education"
+    items: ["B.Sc. in Biology, Institut Teknologi Sepuluh Nopember (2021-2025)", "SMAN 4 Kediri, Science Track"]
+  - title: "Awards"
+    items: ["Best Staff of Department Entrepreneurship (two terms)"]
+  - title: "Languages"
+    items: ["Indonesian", "Javanese", "English (limited working)", "Japanese (basic)"]
 ---
 
-Saya adalah lulusan S1 Biologi ITS yang memiliki ketertarikan besar pada bidang biodiversitas, ekologi, dan konservasi lingkungan. Selama kuliah, saya aktif terlibat dalam kegiatan penelitian, pengamatan lapangan, serta analisis data untuk memahami keanekaragaman hayati dan kondisi ekosistem.
+I am a Biology graduate of ITS with a strong interest in biodiversity, ecology, and environmental conservation. During my studies I was actively involved in research, field observation, and data analysis to understand biodiversity and ecosystem conditions.
 
-Selain itu, saya juga memiliki pengalaman di bidang digital marketing dan tertarik mengembangkan keterampilan di bidang ini untuk mendukung penyebaran informasi, edukasi, dan promosi yang berdampak positif.
+I also have experience in digital marketing and am keen to keep building these skills to support the spread of information, education, and promotion with a positive impact.
 
-Saya percaya bahwa ilmu pengetahuan, data, dan strategi komunikasi dapat berjalan beriringan untuk menciptakan perubahan yang lebih baik bagi lingkungan, masyarakat, dan masa depan.
+I believe that science, data, and communication strategy can work hand in hand to create better outcomes for the environment, society, and the future.

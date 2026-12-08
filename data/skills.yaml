@@ -1,21 +1,21 @@
-# Keahlian di beranda: tampil 4 kartu per baris. Kalau lebih dari 4, slider otomatis aktif
-# (panah, titik halaman, geser di HP). Untuk menambah, salin satu blok "- title: ..." lalu isi.
+# Skills on the home page: 4 cards per row. With more than 4, the slider turns on automatically
+# (arrows, page dots, swipe on mobile). To add one, copy a "- title: ..." block and fill it in.
 #
 # icon: eco | leaf | droplets | file-search | file-text | growth | megaphone | flask | graduation |
 #       briefcase | microscope | translate | pen | database | kanban | chart | code | camera | book
 items:
-  - title: "Ekologi & Biodiversitas"
+  - title: "Ecology & Biodiversity"
     icon: eco
-    desc: "Survei flora-fauna, analisis ekosistem, dan pemantauan keanekaragaman hayati."
+    desc: "Flora-fauna surveys, ecosystem analysis, and biodiversity monitoring."
 
-  - title: "Monitoring Lingkungan"
+  - title: "Environmental Monitoring"
     icon: droplets
-    desc: "Pemantauan kualitas air, tanah, udara, dan analisis data lingkungan."
+    desc: "Water, soil, and air quality monitoring and environmental data analysis."
 
-  - title: "Riset & Publikasi"
+  - title: "Research & Publications"
     icon: file-search
-    desc: "Penelitian ilmiah, pengolahan data, penulisan laporan dan artikel jurnal."
+    desc: "Scientific research, data processing, report and journal article writing."
 
   - title: "Digital Marketing"
     icon: growth
-    desc: "Strategi pemasaran digital, analisis pasar, pembuatan konten, dan optimasi kampanye."
+    desc: "Digital marketing strategy, market analysis, content creation, and campaign optimization."

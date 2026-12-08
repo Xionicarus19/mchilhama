@@ -1,14 +1,14 @@
 ---
 title: "Marketing & R&D Intern"
 company: "PT. Sogeh Bareng Berguna"
-type: "Magang"
+type: "Internship"
 logo: "images/logo/sogeh.png"
 start: "2025-12"
 end: "2026-07"
-location: "Surabaya, Jawa Timur, Indonesia"
-mode: "Di tempat"
-skills: ["Marketing", "Riset", "Analisis Data"]
+location: "Surabaya, East Java, Indonesia"
+mode: "On-site"
+skills: ["Marketing", "Research", "Data Analysis"]
 ---
 
-- Membantu riset pasar, analisis kompetitor, dan pengembangan strategi marketing produk.
-- Mendukung kegiatan promosi dan penyusunan laporan mingguan.
+- Assisted with market research, competitor analysis, and product marketing strategy.
+- Supported promotional activities and weekly reporting.

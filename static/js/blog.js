@@ -63,7 +63,7 @@
       e.preventDefault();
       if (!to) return;
       location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Berlangganan update blog') +
-        '&body=' + encodeURIComponent('Mohon tambahkan email ini ke daftar update blog: ' + f.elements.email.value);
+        '&body=' + encodeURIComponent('Please add this email to the blog update list: ' + f.elements.email.value);
     });
   }
 
@@ -96,7 +96,7 @@
 
     function slug(t) {
       return (t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
-        .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'artikel-baru';
+        .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'new-article';
     }
     function q2(v) { return '"' + String(v).replace(/\\/g, '\\\\').replace(/"/g, '\\"') + '"'; }
 
@@ -105,19 +105,19 @@
       var img = f.image.value.trim();
       if (img && img.indexOf('/') < 0) img = 'images/blog/' + img;
       var head = '---\n' +
-        'title: ' + q2(f.title.value.trim() || 'Judul Artikel') + '\n' +
+        'title: ' + q2(f.title.value.trim() || 'Article Title') + '\n' +
         'date: ' + (f.date.value || '') + '\n' +
         'categories: [' + q2(f.category.value.trim()) + ']\n' +
         'image: ' + q2(img) + '\n' +
         'summary: ' + q2(f.summary.value.trim()) + '\n' +
         'draft: false\n---\n\n';
-      var body = f.body.value.trim() || 'Tulis artikelmu di sini.';
+      var body = f.body.value.trim() || 'Write your article here.';
       var md = head + body + '\n';
       var name = slug(f.title.value);
       var base = 'https://github.com/' + repo + '/new/' + branch + '?filename=' + encodeURIComponent('content/blog/' + name + '.md') + '&value=';
       var url = base + encodeURIComponent(md);
       var tooLong = url.length > MAXURL;
-      if (tooLong) url = base + encodeURIComponent(head + 'Tempel isi artikel di sini (Salin teks dari formulir).\n');
+      if (tooLong) url = base + encodeURIComponent(head + 'Paste the article body here (Copy text from the form).\n');
       gh.href = url;
       note.hidden = !tooLong;
       up.href = 'https://github.com/' + repo + '/upload/' + branch + '/static/images/blog';
@@ -146,7 +146,7 @@
     });
     copy.addEventListener('click', function () {
       var md = build();
-      var done = function () { copy.textContent = 'Tersalin!'; setTimeout(function () { copy.textContent = 'Salin teks'; }, 1600); };
+      var done = function () { copy.textContent = 'Copied!'; setTimeout(function () { copy.textContent = 'Copy text'; }, 1600); };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(md).then(done, function () {});
       else done();
     });

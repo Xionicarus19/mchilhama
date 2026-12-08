@@ -1,22 +1,13 @@
 +++
 date = '2026-10-09T10:41:22+07:00'
 draft = false
-title = 'Proyek Pertama'
+title = 'First Project'
 +++
 
+Short project description: what its goal was and what problem it solved.
 
+**Tech:** Python, HTML, etc.
 
-Deskripsi singkat proyek: apa tujuannya dan masalah apa yang diselesaikan.
+**My role:** what you did in this project.
 
-
-
-\*\*Teknologi:\*\* Python, HTML, dst.
-
-
-
-\*\*Peran saya:\*\* apa yang kamu kerjakan di proyek ini.
-
-
-
-\*\*Link:\*\* \[Lihat proyek](https://github.com/username/nama-repo)
-
+**Link:** [View project](https://github.com/username/repo-name)

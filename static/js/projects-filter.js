@@ -21,7 +21,7 @@
         card.hidden = !show;
         if (show) shown++;
       });
-      if (status) status.textContent = shown + ' proyek ditampilkan';
+      if (status) status.textContent = shown + ' projects shown';
       if (updateHash) {
         try {
           history.replaceState(null, '', key === 'all'

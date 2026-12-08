@@ -26,11 +26,11 @@
 <section class="ct" id="kontak" aria-labelledby="ct-title"{{ with $c.background }} style="{{ printf "--ct-bg: url('%s')" (. | relURL) | safeCSS }}"{{ end }}>
   <div class="wrap ct-grid">
     <div class="ct-main">
-      <p class="ct-kicker">{{ default "Hubungi Saya" $c.kicker }}</p>
-      <h2 class="ct-title" id="ct-title">{{ default "Mari Berkolaborasi" $c.title }}</h2>
-      <p class="ct-text">{{ default "Saya terbuka untuk peluang kerja, penelitian, maupun proyek yang selaras dengan bidang keahlian dan minat saya." $c.text }}</p>
+      <p class="ct-kicker">{{ default "Get in Touch" $c.kicker }}</p>
+      <h2 class="ct-title" id="ct-title">{{ default "Let's Collaborate" $c.title }}</h2>
+      <p class="ct-text">{{ default "I'm open to job opportunities, research, and projects that match my expertise and interests." $c.text }}</p>
       <a class="ct-btn" href="{{ default "contact/" $c.button_link | relURL }}">
-        {{ partial "icon.html" "mail" }}<span>{{ default "Hubungi Saya" $c.button }}</span><span aria-hidden="true">&rarr;</span>
+        {{ partial "icon.html" "mail" }}<span>{{ default "Contact Me" $c.button }}</span><span aria-hidden="true">&rarr;</span>
       </a>
     </div>
 

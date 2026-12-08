@@ -1,140 +1,53 @@
-/* Pill navbar bergaya Liquid Glass (iOS 26).
-   Lapisan 1 (semua browser): kaca bening + kilau tepi + ketebalan.
-   Lapisan 2 (Chrome/Edge, class "lens"): lensa yang membelokkan isi di tepi. */
+/* Navbar minimalis: teks saja, rata kanan.
+   Ubah ukuran/warna lewat variabel di :root. */
 
-/* ===== Atur tampilan kaca di sini ===== */
 :root {
-  --glass-blur: 3px;       /* makin kecil = makin bening */
-  --glass-fill: 0.035;     /* tint putih merata */
-  --glass-bright: 1.08;
-  --glass-sat: 160%;
-
-  /* Ukuran navbar (disamakan dengan alfari.my.id: tinggi pill sekitar 64px) */
-  --pill-pad-x: 22px;      /* jarak kiri-kanan tiap menu */
-  --pill-pad-y: 10px;      /* jarak atas-bawah tiap menu */
-  --pill-font: 1.125rem;   /* 18px */
+  --nav-font: 0.85rem;
+  --nav-gap: 26px;
+  --nav-text: rgba(255, 255, 255, 0.65);
+  --nav-text-active: #fff;
 }
 
-.pill-nav-wrap {
-  position: fixed;
-  top: 20px;
+.site-nav-wrap {
+  position: absolute;          /* ikut tergulung; ganti ke "fixed" kalau mau selalu terlihat */
+  top: 0;
   left: 0;
   right: 0;
-  display: flex;
-  justify-content: center;
   z-index: 100;
-  padding: 0 12px;
+  display: flex;
+  justify-content: flex-end;   /* rata kanan */
+  padding: 22px clamp(16px, 4vw, 56px);
   pointer-events: none;
 }
 
-.pill-nav {
+.site-nav-min {
   pointer-events: auto;
-  position: relative;
-  isolation: isolate;
   display: flex;
   align-items: center;
-  gap: 4px;
-  padding: 8px;
-  border-radius: 999px;
-  max-width: 100%;
-
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.10) 0%, rgba(255, 255, 255, 0) 38%),
-    rgba(255, 255, 255, var(--glass-fill));
-
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat)) brightness(var(--glass-bright));
-  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat)) brightness(var(--glass-bright));
-
-  /* Ketebalan kaca: kilau tajam di kiri-atas, pantulan lembut di kanan-bawah */
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.16),
-    inset 2px 3px 4px -2px rgba(255, 255, 255, 0.75),
-    inset -2px -3px 4px -2px rgba(255, 255, 255, 0.40),
-    inset 0 0 16px 2px rgba(255, 255, 255, 0.06),
-    0 1px 2px rgba(0, 0, 0, 0.22),
-    0 16px 40px rgba(0, 0, 0, 0.40);
+  gap: var(--nav-gap);
 }
 
-/* Efek lensa: hanya Chrome/Edge di desktop. Browser lain mengabaikan url() ini
-   dan tetap memakai kaca bening di atas. */
-@media (hover: hover) and (pointer: fine) and (min-width: 768px) and (prefers-reduced-motion: no-preference) {
-  .pill-nav.lens {
-    backdrop-filter: url(#lg-lens) blur(var(--glass-blur)) saturate(var(--glass-sat)) brightness(var(--glass-bright));
-  }
-}
-
-/* Bingkai kilau: terang di dua sudut berseberangan, memudar di tengah */
-.pill-nav::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  padding: 1.2px;
-  background: linear-gradient(135deg,
-    rgba(255, 255, 255, 0.95) 0%,
-    rgba(255, 255, 255, 0.15) 25%,
-    rgba(255, 255, 255, 0.03) 50%,
-    rgba(255, 255, 255, 0.15) 75%,
-    rgba(255, 255, 255, 0.70) 100%);
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
-  pointer-events: none;
-  z-index: -1;
-}
-
-.pill-link {
-  position: relative;
-  padding: var(--pill-pad-y) var(--pill-pad-x);
-  border-radius: 999px;
-  color: rgba(255, 255, 255, 0.82);
-  font-weight: 600;
-  font-size: var(--pill-font);
-  line-height: 1.55;
+.site-nav-min a {
+  padding: 4px 0;
+  color: var(--nav-text);
+  font-size: var(--nav-font);
+  font-weight: 400;
   text-decoration: none;
   white-space: nowrap;
-  border: 1px solid transparent;
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.55);
-  /* gerakan kenyal seperti iOS */
-  transition: transform 0.35s cubic-bezier(.34, 1.56, .64, 1), background 0.25s, color 0.25s, box-shadow 0.25s;
+  border-bottom: 1px solid transparent;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.35);
+  transition: color 0.2s, border-color 0.2s;
 }
-
-.pill-link:hover {
-  color: #fff;
-  background: rgba(255, 255, 255, 0.10);
-  transform: scale(1.05);
+.site-nav-min a:hover { color: var(--nav-text-active); }
+.site-nav-min a.active {
+  color: var(--nav-text-active);
+  border-bottom-color: rgba(255, 255, 255, 0.7);
 }
-.pill-link:active { transform: scale(0.95); }
+.site-nav-min a:focus-visible { outline: 2px solid rgba(255, 255, 255, 0.7); outline-offset: 4px; }
 
-/* Menu aktif: butiran kaca di dalam kaca */
-.pill-link.active {
-  color: #fff;
-  font-weight: 700;
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.26) 0%, rgba(255, 255, 255, 0.06) 100%);
-  border-color: rgba(255, 255, 255, 0.22);
-  box-shadow:
-    inset 1px 2px 3px -1px rgba(255, 255, 255, 0.85),
-    inset -1px -2px 3px -1px rgba(255, 255, 255, 0.35),
-    0 4px 14px rgba(0, 0, 0, 0.30);
-}
-
-.pill-link:focus-visible {
-  outline: 2px solid var(--cyan, #2ec4f1);
-  outline-offset: 2px;
-}
-
-/* Beranda: nav melayang di atas hero. Halaman dalam: beri jarak. */
-body.inner { padding-top: 90px; }
-
-/* HP: menu boleh digeser ke samping kalau tidak muat */
 @media (max-width: 600px) {
-  .pill-nav { overflow-x: auto; scrollbar-width: none; }
-  .pill-nav::-webkit-scrollbar { display: none; }
-  .pill-link { padding: 8px 11px; font-size: 0.8rem; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .pill-link { transition: none; }
-  .pill-link:hover, .pill-link:active { transform: none; }
+  .site-nav-wrap { padding-top: 16px; }
+  .site-nav-min { gap: 14px; overflow-x: auto; scrollbar-width: none; }
+  .site-nav-min::-webkit-scrollbar { display: none; }
+  .site-nav-min a { font-size: 0.78rem; }
 }

@@ -2,36 +2,36 @@
 title: "Marketing & E-commerce"
 date: 2026-10-09
 weight: 2
-summary: "Iklan TikTok Shop & Shopee, konten sosial media, landing page, dan analisis harga."
+summary: "TikTok Shop & Shopee ads, social media content, landing pages, and price analysis."
 draft: false
 ---
 
-## Ringkasan
+## Summary
 
-Pengelolaan iklan marketplace, konten, dan analisis untuk meningkatkan penjualan.
+Marketplace ad management, content, and analysis to grow sales.
 
-## Hasil utama
+## Key Results
 
-- ROI iklan naik dari **1,90 menjadi 3,27**
-- Biaya per order turun sekitar **57%**
-- Penjualan Shopee naik **702% MoM**
+- Ad ROI rose from **1.90 to 3.27**
+- Cost per order dropped by about **57%**
+- Shopee sales grew **702% MoM**
 
-## Yang saya kerjakan
+## What I Did
 
-- Iklan TikTok Shop dan Shopee
-- Konten sosial media
-- Landing page
-- Laporan analisis harga
-- Digital marketing di Funvita Indonesia
+- TikTok Shop and Shopee ads
+- Social media content
+- Landing pages
+- Price analysis reports
+- Digital marketing at Funvita Indonesia
 
-## Studi kasus: pengelolaan toko (isi bertahap)
+## Case Study: Store Management (to be added)
 
-**Konteks:** [isi: produk, platform, periode]
+**Context:** [add: product, platform, period]
 
-**Peran saya:** E-commerce specialist
+**My role:** E-commerce specialist
 
-**Proses:** [isi: strategi iklan, optimasi listing, dst.]
+**Process:** [add: ad strategy, listing optimization, etc.]
 
-**Hasil:** [isi: angka sebelum dan sesudah, tambahkan screenshot dashboard]
+**Results:** [add: before and after figures, include a dashboard screenshot]
 
-**Tools:** [isi]
+**Tools:** [add]

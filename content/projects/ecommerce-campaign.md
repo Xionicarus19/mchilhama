@@ -4,18 +4,18 @@ weight: 3
 category: "Digital Marketing"
 icon: megaphone
 image: "images/proyek/digital-marketing.jpg"
-labels: ["TikTok Shop", "Shopee", "Analisis Data"]
-summary: "Optimasi iklan dan strategi konten di TikTok Shop & Shopee selama magang Marketing & R&D."
+labels: ["TikTok Shop", "Shopee", "Data Analysis"]
+summary: "Ad optimization and content strategy on TikTok Shop & Shopee during the Marketing & R&D internship."
 ---
 
-## Gambaran umum
+## Overview
 
-(Isi dengan latar belakang dan tujuan proyek ini.)
+(Add the background and goals of this project.)
 
-## Peran saya
+## My Role
 
-(Isi dengan tugas dan tanggung jawabmu di proyek ini.)
+(Add your tasks and responsibilities in this project.)
 
-## Hasil
+## Results
 
-(Isi dengan hasil atau capaian yang bisa ditunjukkan.)
+(Add the results or achievements you can show.)

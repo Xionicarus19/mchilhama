@@ -1,6 +1,6 @@
 ---
-title: "Karya & Proyek"
-description: "Pilih jalur keahlian"
+title: "Projects"
+description: "Choose a field of expertise"
 ---
 
-Karya saya dikelompokkan menjadi lima kategori. Pilih yang paling relevan untukmu.
+My work is grouped into several categories. Pick the one most relevant to you.

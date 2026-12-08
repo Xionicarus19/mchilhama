@@ -13,21 +13,21 @@
     <div class="skills">
       <div class="hs-head">
         <div>
-          <p class="hs-kicker">Keahlian</p>
-          <h2 class="hs-title" id="hs-skills-title">Keahlian yang Saya <span>Kuasai</span></h2>
+          <p class="hs-kicker">Skills</p>
+          <h2 class="hs-title" id="hs-skills-title">Skills I <span>Bring</span></h2>
         </div>
-        <div class="skills__controls" aria-label="Navigasi slide keahlian">
-          <button type="button" class="skills__btn" data-skills-prev aria-label="Geser ke kiri">
+        <div class="skills__controls" aria-label="Skills slider navigation">
+          <button type="button" class="skills__btn" data-skills-prev aria-label="Slide left">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
           </button>
-          <button type="button" class="skills__btn" data-skills-next aria-label="Geser ke kanan">
+          <button type="button" class="skills__btn" data-skills-next aria-label="Slide right">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
           </button>
         </div>
       </div>
 
       <div class="skills-slider" data-skills-slider>
-        <div class="skills-track" tabindex="0" role="list" aria-label="Daftar keahlian">
+        <div class="skills-track" tabindex="0" role="list" aria-label="Skills list">
           {{ range . }}
           <article class="skill-card" role="listitem">
             <span class="skill-card__icon" aria-hidden="true">{{ partial "icon.html" .icon }}</span>
@@ -36,7 +36,7 @@
           </article>
           {{ end }}
         </div>
-        <div class="skills-dots" data-skills-dots role="tablist" aria-label="Halaman keahlian"></div>
+        <div class="skills-dots" data-skills-dots role="tablist" aria-label="Skills pages"></div>
       </div>
     </div>
   </div>
@@ -49,10 +49,10 @@
   <div class="wrap">
     <div class="hs-head">
       <div>
-        <p class="hs-kicker">Proyek Pilihan</p>
-        <h2 class="hs-title" id="hs-proj-title">Karya yang Pernah <span>Saya Kerjakan</span></h2>
+        <p class="hs-kicker">Featured Projects</p>
+        <h2 class="hs-title" id="hs-proj-title">Work I've <span>Done</span></h2>
       </div>
-      <a class="hs-link" href="{{ "projects/" | relURL }}">Lihat Semua Proyek <span aria-hidden="true">&rarr;</span></a>
+      <a class="hs-link" href="{{ "projects/" | relURL }}">View All Projects <span aria-hidden="true">&rarr;</span></a>
     </div>
 
     <div class="proj-grid">
@@ -89,13 +89,13 @@
 {{/* Urutkan publikasi dari tahun terbaru; yang tampil di beranda = tahun paling baru */}}
 {{ $pubs := sort site.Data.publications.items "year" "desc" }}
 {{ if or $timeline $pubs }}
-<section class="hs" id="pengalaman" aria-label="Pengalaman, pendidikan, dan publikasi">
+<section class="hs" id="pengalaman" aria-label="Experience, education, and publications">
   <div class="wrap">
     <div class="xp-grid">
       {{ with $timeline }}
       <div class="xp-col">
-        <p class="hs-kicker">Pengalaman &amp; Pendidikan</p>
-        <h2 class="hs-title hs-title--lg">Riwayat Perjalanan</h2>
+        <p class="hs-kicker">Experience &amp; Education</p>
+        <h2 class="hs-title hs-title--lg">My Journey</h2>
         <ol class="tl">
           {{ range . }}
           <li>
@@ -113,8 +113,8 @@
 
       {{ with $pubs }}{{ with index . 0 }}
       <div class="pub">
-        <p class="hs-kicker">Publikasi</p>
-        <h2 class="hs-title hs-title--md">Penelitian Terbaru</h2>
+        <p class="hs-kicker">Publications</p>
+        <h2 class="hs-title hs-title--md">Latest Research</h2>
         <div class="pub-inner">
           <div class="pub-media{{ if not .image }} is-empty{{ end }}">
             {{ with .image }}<img src="{{ . | relURL }}" alt="" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-empty');this.remove()">{{ end }}
@@ -126,7 +126,7 @@
             {{ end }}
             {{ with .desc }}<p class="pub-desc">{{ . }}</p>{{ end }}
             {{ with .link }}
-            <a class="hs-btn" href="{{ . | relURL }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener"{{ end }}>Baca Selengkapnya <span aria-hidden="true">&rarr;</span></a>
+            <a class="hs-btn" href="{{ . | relURL }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener"{{ end }}>Read More <span aria-hidden="true">&rarr;</span></a>
             {{ end }}
           </div>
         </div>

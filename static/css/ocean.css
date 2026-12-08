@@ -33,7 +33,7 @@ img { max-width: 100%; }
   display: flex; align-items: center; justify-content: space-between;
   padding: 22px clamp(20px, 5vw, 64px);
 }
-body.inner .site-header { position: relative; background: var(--abyss); border-bottom: 1px solid var(--line); }
+body.inner .site-header { position: relative; background: var(--abyss); border-bottom: 0; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.1rem; color: var(--cyan); }
 .brand span { color: var(--text); }
 .brand-img { height: 36px; width: auto; max-width: 160px; object-fit: contain; display: block; }
@@ -144,8 +144,11 @@ body.home .site-nav ul a { color: #e8f4fb; text-shadow: 0 1px 12px rgba(0, 0, 0,
 }
 .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
 .hero-photo .placeholder { width: 100%; height: 100%; color: rgba(127, 211, 242, .35); }
-.hero-photo.cutout { aspect-ratio: auto; height: clamp(320px, 88vh, 940px); border: 0; border-radius: 0; overflow: visible; background: none; box-shadow: none; filter: drop-shadow(0 24px 40px rgba(0, 0, 0, .55)); }
-.hero-photo.cutout img { width: auto; height: 100%; object-fit: contain; }
+.hero-photo.cutout { aspect-ratio: auto; height: clamp(320px, 88vh, 940px); border: 0; border-radius: 0; overflow: visible; background: none; box-shadow: none; filter: none; }
+.hero-photo.cutout img { width: auto; height: 100%; object-fit: contain; opacity: 1.00;
+  /* bagian bawah foto memudar halus ke latar, tanpa garis potong */
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 100%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 71%, transparent 100%); }
 @keyframes photoIn { from { opacity: 0; transform: translateY(24px) scale(.97); } to { opacity: 1; transform: none; } }
 
 
@@ -178,7 +181,7 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); line-height: 1.2; margin: 0 0 36px
 .cta-band p { color: var(--muted); margin: 0 0 28px; }
 
 /* ---------- Halaman dalam ---------- */
-.page-head { padding: 72px 0 32px; background: linear-gradient(180deg, var(--deep), var(--abyss)); }
+.page-head { padding: 72px 0 32px; background: linear-gradient(180deg, var(--abyss) 0%, #031c31 40%, var(--abyss) 100%); }
 .page-head h1 { margin: 0; font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.15; letter-spacing: -.02em; }
 .page-head .lead { margin: 14px 0 0; max-width: 60ch; color: var(--muted); }
 .prose { font-size: 1.05rem; }
