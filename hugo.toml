@@ -25,7 +25,7 @@ title = "Ilham"
   showLogoText = true
   # Ikon di tab browser (favicon). Gambar persegi, misalnya "images/favicon.png" (kosong = ikon gelombang bawaan)
   favicon = "images/Logo porto.png"
-  heroRole = "Biology & Marketer Digital"
+  heroRole = "Portofolio"
   cvFile = "cv.pdf"
   # Tautan sosial (kosongkan untuk menyembunyikan)
   github = "https://github.com/Xionicarus19"
