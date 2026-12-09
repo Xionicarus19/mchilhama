@@ -276,6 +276,62 @@
     update();
   })();
 </script>
+<style id="glass-cards">
+  /* ===== Kartu kaca (liquid glass) untuk semua tampilan berbentuk kotak =====
+     Atur kekuatan efek lewat variabel di bawah. */
+  :root {
+    --glass-tint-a: rgba(255, 255, 255, 0.075);   /* warna kaca, sisi kiri atas */
+    --glass-tint-b: rgba(255, 255, 255, 0.018);   /* warna kaca, sisi kanan bawah */
+    --glass-sheen:  rgba(255, 255, 255, 0.09);    /* kilau di bagian atas kartu */
+    --glass-border: rgba(255, 255, 255, 0.17);
+    --glass-blur:   14px;
+  }
+
+  body .skill-card,
+  body .proj-card,
+  body .pub,
+  body .pj-card,
+  body .card,
+  body .ab-note,
+  body .ab-cert,
+  body .ab-chip,
+  body .bl-card,
+  body .bl-box,
+  body .bl-sub {
+    background:
+      linear-gradient(180deg, var(--glass-sheen), rgba(255, 255, 255, 0) 42%),
+      linear-gradient(145deg, var(--glass-tint-a), var(--glass-tint-b));
+    border: 1px solid var(--glass-border);
+    -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(160%);
+    backdrop-filter: blur(var(--glass-blur)) saturate(160%);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.30),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.05),
+      0 10px 34px rgba(0, 0, 0, 0.18);
+  }
+
+  /* tombol panah slider keahlian dan label kecil ikut kaca */
+  body .skills__btn {
+    background: linear-gradient(145deg, var(--glass-tint-a), var(--glass-tint-b));
+    border: 1px solid var(--glass-border);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }
+  body .proj-tags li,
+  body .pj-tags li,
+  body .skill-card__tags li {
+    background: rgba(255, 255, 255, 0.07);
+    border-color: rgba(255, 255, 255, 0.16);
+  }
+
+  /* browser tanpa backdrop-filter: gelapkan sedikit agar teks tetap terbaca */
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    body .skill-card, body .proj-card, body .pub, body .pj-card, body .card,
+    body .ab-note, body .ab-cert, body .ab-chip, body .bl-card, body .bl-box, body .bl-sub {
+      background: rgba(6, 36, 62, 0.72);
+    }
+  }
+</style>
 <header class="site-nav-wrap">
   <div class="nav-scrim" aria-hidden="true"></div>
   <div class="nav-shell">
