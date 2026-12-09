@@ -10,12 +10,13 @@ summary: "Analysis of microplastic characteristics and EDI comparison in consume
 
 ## Overview
 
-(Add the background and goals of this project.)
+Undergraduate thesis research on microplastic characteristics and a comparison of estimated daily intake (EDI) in consumed shellfish from Kenjeran and Balekambang.
 
 ## My Role
 
-(Add your tasks and responsibilities in this project.)
+- Analyzed microplastic characteristics, including FTIR identification
+- Compared EDI values between the two locations
 
 ## Results
 
-(Add the results or achievements you can show.)
+- Published in BIO Web of Conferences (2025)

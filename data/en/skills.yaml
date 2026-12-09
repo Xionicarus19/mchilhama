@@ -1,0 +1,21 @@
+# Skills on the home page: 4 cards per row. With more than 4, the slider turns on automatically
+# (arrows, page dots, swipe on mobile). To add one, copy a "- title: ..." block and fill it in.
+#
+# icon: eco | leaf | droplets | file-search | file-text | growth | megaphone | flask | graduation |
+#       briefcase | microscope | translate | pen | database | kanban | chart | code | camera | book
+items:
+  - title: "Ecology & Biodiversity"
+    icon: eco
+    desc: "Flora-fauna surveys, ecosystem analysis, and biodiversity monitoring."
+
+  - title: "Environmental Monitoring"
+    icon: droplets
+    desc: "Water, soil, and air quality monitoring and environmental data analysis."
+
+  - title: "Research & Publications"
+    icon: file-search
+    desc: "Scientific research, data processing, report and journal article writing."
+
+  - title: "Digital Marketing"
+    icon: growth
+    desc: "Digital marketing strategy, market analysis, content creation, and campaign optimization."

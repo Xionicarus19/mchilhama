@@ -10,12 +10,13 @@ summary: "Plant maintenance and propagation, collection documentation, plus scie
 
 ## Overview
 
-(Add the background and goals of this project.)
+Plant care and conservation work at BRIN Kebun Raya Purwodadi, alongside scientific publication and communication for student audiences.
 
 ## My Role
 
-(Add your tasks and responsibilities in this project.)
+- Maintained and propagated collection plants
+- Documented the collection and recorded plant data
 
 ## Results
 
-(Add the results or achievements you can show.)
+- Scientific publication and communication for student audiences

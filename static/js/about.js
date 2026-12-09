@@ -21,7 +21,7 @@
     var open = false;
     function apply() {
       items.forEach(function (li, i) { li.hidden = !open && i >= show; });
-      btn.textContent = open ? 'Show less' : 'View all certificates (' + items.length + ')';
+      btn.textContent = open ? ((document.documentElement.lang === 'id') ? 'Tampilkan lebih sedikit' : 'Show less') : ((document.documentElement.lang === 'id') ? 'Lihat semua sertifikat (' : 'View all certificates (') + items.length + ')';
     }
     btn.hidden = false;
     btn.addEventListener('click', function () { open = !open; apply(); });

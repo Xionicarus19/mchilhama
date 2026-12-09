@@ -10,12 +10,15 @@ summary: "Ad optimization and content strategy on TikTok Shop & Shopee during th
 
 ## Overview
 
-(Add the background and goals of this project.)
+Ad optimization and content strategy on TikTok Shop and Shopee during the Marketing & R&D internship at PT Sogeh Bareng Berguna.
 
 ## My Role
 
-(Add your tasks and responsibilities in this project.)
+- Managed TikTok Shop and Shopee ads
+- Built content strategy for both marketplaces
 
 ## Results
 
-(Add the results or achievements you can show.)
+- Ad ROI rose from 1.90 to 3.27
+- Cost per order dropped by about 57%
+- Shopee sales grew 702% month over month

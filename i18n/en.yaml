@@ -1,0 +1,228 @@
+- id: lang
+  translation: "en"
+
+- id: lang_short
+  translation: "ID"
+
+- id: lang_title
+  translation: "Bahasa Indonesia"
+
+- id: nav_menu
+  translation: "Open menu"
+
+- id: nav_aria
+  translation: "Main navigation"
+
+- id: nav_home
+  translation: "Home"
+
+- id: nav_projects
+  translation: "Projects"
+
+- id: nav_experience
+  translation: "Experience"
+
+- id: nav_about
+  translation: "About"
+
+- id: nav_blog
+  translation: "Blog"
+
+- id: nav_contact
+  translation: "Contact"
+
+- id: skills_kicker
+  translation: "Skills"
+
+- id: skills_title_a
+  translation: "Skills I"
+
+- id: skills_title_b
+  translation: "Bring"
+
+- id: skills_nav_aria
+  translation: "Skills slider navigation"
+
+- id: slide_left
+  translation: "Slide left"
+
+- id: slide_right
+  translation: "Slide right"
+
+- id: skills_list_aria
+  translation: "Skills list"
+
+- id: skills_pages_aria
+  translation: "Skills pages"
+
+- id: featured_kicker
+  translation: "Featured Projects"
+
+- id: featured_title_a
+  translation: "Work I've"
+
+- id: featured_title_b
+  translation: "Done"
+
+- id: view_all_projects
+  translation: "View All Projects"
+
+- id: journey_aria
+  translation: "Experience, education, and publications"
+
+- id: journey_kicker
+  translation: "Experience & Education"
+
+- id: journey_title
+  translation: "My Journey"
+
+- id: pub_kicker
+  translation: "Publications"
+
+- id: pub_title
+  translation: "Latest Research"
+
+- id: read_more
+  translation: "Read More"
+
+- id: contact_kicker
+  translation: "Get in Touch"
+
+- id: contact_title
+  translation: "Let's Collaborate"
+
+- id: contact_text
+  translation: "I'm open to job opportunities, research, and projects that match my expertise and interests."
+
+- id: contact_btn
+  translation: "Contact Me"
+
+- id: rights
+  translation: "All rights reserved."
+
+- id: photo_of
+  translation: "Photo of"
+
+- id: photo_placeholder
+  translation: "Photo placeholder"
+
+- id: latest_posts
+  translation: "Latest posts"
+
+- id: read_word
+  translation: "Read"
+
+- id: view_word
+  translation: "View"
+
+- id: social_aria
+  translation: "Social links"
+
+- id: breadcrumb_home
+  translation: "Home"
+
+- id: about_me
+  translation: "About Me"
+
+- id: about_skills
+  translation: "Skills"
+
+- id: certs_latest
+  translation: "Latest Certificates"
+
+- id: view_credential
+  translation: "View credential"
+
+- id: view_all_certs
+  translation: "View all certificates"
+
+- id: download_cv
+  translation: "Download CV"
+
+- id: months_short
+  translation: "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec"
+
+- id: months_long
+  translation: "January,February,March,April,May,June,July,August,September,October,November,December"
+
+- id: experience_default
+  translation: "Experience"
+
+- id: present
+  translation: "Present"
+
+- id: yr
+  translation: "yr"
+
+- id: mo
+  translation: "mo"
+
+- id: see_more
+  translation: "see more"
+
+- id: and_word
+  translation: "and"
+
+- id: skills_word
+  translation: "skills"
+
+- id: portfolio_kicker
+  translation: "Portfolio"
+
+- id: pj_heading
+  translation: "Work & Projects"
+
+- id: pj_lead
+  translation: "A selection of projects and experience in the environment, research, and digital marketing."
+
+- id: pj_filter_aria
+  translation: "Filter projects by category"
+
+- id: all_word
+  translation: "All"
+
+- id: view_details
+  translation: "View Details"
+
+- id: bl_general
+  translation: "General"
+
+- id: bl_filter_aria
+  translation: "Filter by category"
+
+- id: bl_search
+  translation: "Search articles..."
+
+- id: bl_search_aria
+  translation: "Search articles"
+
+- id: bl_min_read
+  translation: "min read"
+
+- id: bl_read_more
+  translation: "Read more"
+
+- id: bl_no_match
+  translation: "No matching articles."
+
+- id: bl_empty
+  translation: "Articles are coming soon."
+
+- id: bl_categories
+  translation: "Categories"
+
+- id: bl_recent
+  translation: "Recent Articles"
+
+- id: bl_subscribe
+  translation: "Subscribe for Updates"
+
+- id: bl_subscribe_text
+  translation: "Get the latest articles delivered to your email."
+
+- id: bl_email
+  translation: "Enter your email"
+
+- id: bl_subscribe_btn
+  translation: "Subscribe"
+

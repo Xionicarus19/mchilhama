@@ -13,7 +13,7 @@
   <div class="wrap sf2-row">
     <p class="sf2-copy">&copy; {{ now.Year }} {{ default site.Title site.Params.heroName }}.</p>
     {{ if $links }}
-    <ul class="sf2-links" aria-label="Social links">
+    <ul class="sf2-links" aria-label="{{ i18n "social_aria" }}">
       {{ range $links }}
       <li><a href="{{ .href }}" aria-label="{{ .label }}"{{ if hasPrefix .href "http" }} target="_blank" rel="noopener"{{ end }}>{{ partial "icon.html" .icon }}</a></li>
       {{ end }}

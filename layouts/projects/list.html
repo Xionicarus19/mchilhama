@@ -36,9 +36,9 @@
   <div class="wrap">
     <header class="pj-head">
       <div class="pj-head__text">
-        <p class="pj-kicker">Portfolio</p>
-        <h1 class="pj-title">{{ .Params.heading | default "Work & Projects" }}</h1>
-        <p class="pj-lead">{{ .Params.lead | default "A selection of projects and experience in the environment, research, and digital marketing." }}</p>
+        <p class="pj-kicker">{{ i18n "portfolio_kicker" }}</p>
+        <h1 class="pj-title">{{ .Params.heading | default (i18n "pj_heading") }}</h1>
+        <p class="pj-lead">{{ .Params.lead | default (i18n "pj_lead") }}</p>
       </div>
       <div class="pj-head__add" data-pj-admin hidden>
         <button type="button" class="pj-addbtn" data-pj-open><span class="pj-addbtn__plus" aria-hidden="true">{{ partial "icon.html" "plus" }}</span>Add New Project</button>
@@ -48,8 +48,8 @@
 
     {{ if $items }}
     {{ if gt (len $cats) 1 }}
-    <ul class="pj-filter" data-pj-filter aria-label="Filter projects by category">
-      <li><button type="button" class="pj-chip" data-filter="all" aria-pressed="true">All</button></li>
+    <ul class="pj-filter" data-pj-filter aria-label="{{ i18n "pj_filter_aria" }}">
+      <li><button type="button" class="pj-chip" data-filter="all" aria-pressed="true">{{ i18n "all_word" }}</button></li>
       {{ range $cats }}
       <li><button type="button" class="pj-chip" data-filter="{{ . | urlize }}" aria-pressed="false"><span class="pj-chip__ico" aria-hidden="true">{{ partial "icon.html" (index $catIcon .) }}</span>{{ . }}</button></li>
       {{ end }}
@@ -71,7 +71,7 @@
           {{ with .Params.labels }}
           <ul class="pj-tags">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
           {{ end }}
-          <span class="pj-more">View Details <span aria-hidden="true">&rarr;</span></span>
+          <span class="pj-more">{{ i18n "view_details" }} <span aria-hidden="true">&rarr;</span></span>
         </div>
       </article>
       {{ end }}

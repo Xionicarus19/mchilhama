@@ -1,0 +1,10 @@
+# Latest Research: only the FIRST publication in this list is shown.
+# image : portrait photo (3:4 ratio, e.g. 900x1200). Put it in static/images/publikasi/.
+# link  : article URL (e.g. DOI). If empty, the "Read More" button is hidden.
+items:
+  - title: "Characteristics of microplastics and comparison of estimated daily intake levels (EDI) in consumption shells in Kenjeran and Balekambang"
+    venue: "BIO Web of Conferences"
+    year: "2025"
+    desc: "Analyzes microplastic characteristics and compares EDI values in consumed shellfish from the Madura Strait and the southern coast of East Java."
+    image: "images/publikasi/mikroplastik.jpg"
+    link: ""

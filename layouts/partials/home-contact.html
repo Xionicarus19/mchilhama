@@ -4,7 +4,8 @@
   Daftar kontak diambil dari hugo.toml: linkedin, email, github, instagram (yang kosong tidak tampil).
   Pakai di layouts/index.html dengan:  {{ partial "home-contact.html" . }}
 */ -}}
-{{ $c := default (dict) site.Data.contact }}
+{{ $L := printf "%s" (i18n "lang") }}
+{{ $c := default (dict) (index site.Data $L).contact }}
 {{ $tagline := default (slice "Nature" "Data" "Better Future") $c.tagline }}
 
 {{ $links := slice }}
@@ -26,11 +27,11 @@
 <section class="ct" id="kontak" aria-labelledby="ct-title"{{ with $c.background }} style="{{ printf "--ct-bg: url('%s')" (. | relURL) | safeCSS }}"{{ end }}>
   <div class="wrap ct-grid">
     <div class="ct-main">
-      <p class="ct-kicker">{{ default "Get in Touch" $c.kicker }}</p>
-      <h2 class="ct-title" id="ct-title">{{ default "Let's Collaborate" $c.title }}</h2>
-      <p class="ct-text">{{ default "I'm open to job opportunities, research, and projects that match my expertise and interests." $c.text }}</p>
-      <a class="ct-btn" href="{{ default "contact/" $c.button_link | relURL }}">
-        {{ partial "icon.html" "mail" }}<span>{{ default "Contact Me" $c.button }}</span><span aria-hidden="true">&rarr;</span>
+      <p class="ct-kicker">{{ default (i18n "contact_kicker") $c.kicker }}</p>
+      <h2 class="ct-title" id="ct-title">{{ default (i18n "contact_title") $c.title }}</h2>
+      <p class="ct-text">{{ default (i18n "contact_text") $c.text }}</p>
+      <a class="ct-btn" href="{{ default "contact/" $c.button_link | relLangURL }}">
+        {{ partial "icon.html" "mail" }}<span>{{ default (i18n "contact_btn") $c.button }}</span><span aria-hidden="true">&rarr;</span>
       </a>
     </div>
 
@@ -52,7 +53,7 @@
 
 <footer class="site-footer sf">
   <div class="wrap sf-inner">
-    <p class="sf-copy">&copy; {{ now.Year }} {{ default site.Title site.Params.heroName }}. All rights reserved.</p>
+    <p class="sf-copy">&copy; {{ now.Year }} {{ default site.Title site.Params.heroName }}. {{ i18n "rights" }}</p>
     <p class="sf-tag">
       <span class="sf-leaf" aria-hidden="true">{{ partial "icon.html" "leaf" }}</span>
       {{ range $i, $w := $tagline }}{{ if $i }}<i aria-hidden="true">&bull;</i>{{ end }}<span>{{ $w }}</span>{{ end }}

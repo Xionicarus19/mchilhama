@@ -17,7 +17,3 @@ Visual material design for education and publication, mainly with Canva.
 - Practicum modules
 - Certificates
 - Course material presentation design
-
-## Sample Work (to be added)
-
-[add screenshots of slides, posters, or modules with a short explanation]

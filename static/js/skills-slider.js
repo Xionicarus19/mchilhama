@@ -67,7 +67,7 @@
           var b = document.createElement('button');
           b.type = 'button';
           b.setAttribute('role', 'tab');
-          b.setAttribute('aria-label', 'Page ' + (i + 1));
+          b.setAttribute('aria-label', ((document.documentElement.lang === 'id') ? 'Halaman ' : 'Page ') + (i + 1));
           b.addEventListener('click', function () { goTo(i); });
           dotsWrap.appendChild(b);
         })(i);

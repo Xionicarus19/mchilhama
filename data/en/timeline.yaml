@@ -1,0 +1,22 @@
+# Journey timeline (listed top to bottom as written).
+# icon: see the list in data/skills.yaml
+items:
+  - period: "2024 – 2025"
+    title: "Laboratory Assistant (6 Courses)"
+    subtitle: "Plant Systematics • Ecology 1 & 2 • Marine Biology Oceanography"
+    icon: flask
+
+  - period: "2024"
+    title: "Digital Marketing Intern"
+    subtitle: "MagangHub (6 months)"
+    icon: megaphone
+
+  - period: "2024"
+    title: "Biodiversity Surveyor"
+    subtitle: "PT. Antam Tbk (several projects)"
+    icon: leaf
+
+  - period: "2026"
+    title: "Bachelor of Biology"
+    subtitle: "Institut Teknologi Sepuluh Nopember (ITS)"
+    icon: graduation

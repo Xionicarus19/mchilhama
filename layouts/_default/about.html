@@ -6,7 +6,7 @@
 {{ define "main" }}
 {{- $repo := site.Params.githubRepo | default "Xionicarus19/mchilhama" -}}
 {{- $branch := site.Params.githubBranch | default "main" -}}
-{{- $mn := slice "Jan" "Feb" "Mar" "Apr" "May" "Jun" "Jul" "Aug" "Sep" "Oct" "Nov" "Dec" -}}
+{{- $mn := split (i18n "months_short") "," -}}
 <link rel="stylesheet" href="{{ "css/about.css" | relURL }}">
 {{- $photo := .Params.photo | default site.Params.heroPhoto -}}
 <section class="ab-hero">
@@ -37,7 +37,7 @@
       {{- with site.Params.github }}{{ $links = $links | append (dict "l" "GitHub" "i" "github" "h" .) }}{{ end -}}
       {{- with site.Params.email }}{{ $links = $links | append (dict "l" "Email" "i" "mail" "h" (printf "mailto:%s" .)) }}{{ end -}}
       {{ if $links }}
-      <ul class="ab-social" aria-label="Social links">
+      <ul class="ab-social" aria-label="{{ i18n "social_aria" }}">
         {{ range $links }}<li><a href="{{ .h }}" aria-label="{{ .l }}"{{ if hasPrefix .h "http" }} target="_blank" rel="noopener"{{ end }}>{{ partial "icon.html" .i }}</a></li>{{ end }}
       </ul>
       {{ end }}
@@ -48,13 +48,13 @@
 
     <div class="ab-main">
       <section class="ab-block">
-        <h2 class="ab-h"><span class="ab-h__ico" aria-hidden="true">{{ partial "icon.html" "leaf" }}</span>About Me</h2>
+        <h2 class="ab-h"><span class="ab-h__ico" aria-hidden="true">{{ partial "icon.html" "leaf" }}</span>{{ i18n "about_me" }}</h2>
         <div class="ab-prose">{{ .Content }}</div>
       </section>
 
       {{ with .Params.skills }}
       <section class="ab-block ab-block--line">
-        <h2 class="ab-h"><span class="ab-h__ico" aria-hidden="true">{{ partial "icon.html" "microscope" }}</span>Skills</h2>
+        <h2 class="ab-h"><span class="ab-h__ico" aria-hidden="true">{{ partial "icon.html" "microscope" }}</span>{{ i18n "about_skills" }}</h2>
         <ul class="ab-chips">
           {{ range . }}<li><span class="ab-chip"><span class="ab-chip__ico" aria-hidden="true">{{ partial "icon.html" .icon }}</span>{{ .name }}</span></li>{{ end }}
         </ul>
@@ -69,7 +69,7 @@
       {{- $show := int (.Params.show | default 4) -}}
       <section class="ab-block ab-block--line" id="sertifikat">
         <div class="ab-certhead">
-          <h2 class="ab-h"><span class="ab-h__ico" aria-hidden="true">{{ partial "icon.html" "award" }}</span>{{ .Params.heading | default "Latest Certificates" }}</h2>
+          <h2 class="ab-h"><span class="ab-h__ico" aria-hidden="true">{{ partial "icon.html" "award" }}</span>{{ .Params.heading | default (i18n "certs_latest") }}</h2>
           <button type="button" class="ab-addbtn" data-ab-open data-ab-admin hidden><span aria-hidden="true">{{ partial "icon.html" "plus" }}</span>Add Certificate</button>
         </div>
         {{ if $all }}
@@ -84,12 +84,12 @@
               <h3>{{ .Title }}</h3>
               {{ with .Params.issuer }}<p class="ab-cert__issuer">{{ . }}</p>{{ end }}
               {{ if .Params.date }}<p class="ab-cert__date"><span class="ab-ico" aria-hidden="true">{{ partial "icon.html" "calendar" }}</span>{{ index $mn (sub (int (.Date.Format "1")) 1) }} {{ .Date.Year }}</p>{{ end }}
-              {{ with .Params.link }}<a class="ab-cert__link" href="{{ . }}" target="_blank" rel="noopener">View credential <span aria-hidden="true">&nearr;</span></a>{{ end }}
+              {{ with .Params.link }}<a class="ab-cert__link" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "view_credential" }} <span aria-hidden="true">&nearr;</span></a>{{ end }}
             </div>
           </li>
           {{ end }}
         </ul>
-        {{ if gt (len $all) $show }}<button type="button" class="ab-certmore" data-ab-more hidden>View all certificates ({{ len $all }})</button>{{ end }}
+        {{ if gt (len $all) $show }}<button type="button" class="ab-certmore" data-ab-more hidden>{{ i18n "view_all_certs" }} ({{ len $all }})</button>{{ end }}
         {{ else }}
         <p class="ab-certnone">No certificates yet. Create a file in <code>content/certificates/</code>.</p>
         {{ end }}
@@ -129,7 +129,7 @@
           </div>
           {{ end }}
         </div>
-        {{ with site.Params.cvFile }}<a class="ab-cv" href="{{ . | relURL }}" download>Unduh CV <span aria-hidden="true">&darr;</span></a>{{ end }}
+        {{ with site.Params.cvFile }}{{ if fileExists (printf "static/%s" .) }}<a class="ab-cv" href="{{ . | relURL }}" download>{{ i18n "download_cv" }} <span aria-hidden="true">&darr;</span></a>{{ end }}{{ end }}
       </section>
       {{ end }}
     </div>

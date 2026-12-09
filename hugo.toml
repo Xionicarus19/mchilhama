@@ -1,14 +1,31 @@
 baseURL = "https://xionicarus19.github.io/mchilhama/"
-languageCode = "en-US"
 defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false   # English di /, Indonesia di /id/
 title = "Ilham"
+
+[languages]
+  [languages.en]
+    languageName = "English"
+    languageCode = "en-US"
+    weight = 1
+    contentDir = "content"
+    [languages.en.params]
+      description = "A biologist bridging science, data, and digital communication"
+      heroRole = "Portfolio"
+  [languages.id]
+    languageName = "Indonesia"
+    languageCode = "id-ID"
+    weight = 2
+    contentDir = "content_id"
+    [languages.id.params]
+      description = "Biolog yang menjembatani sains, data, dan komunikasi digital"
+      heroRole = "Portofolio"
 
 [pagination]
   pagerSize = 10
 
 [params]
-  description = "A biologist bridging science, data, and digital communication"
-  # Nama di hero beranda (dianimasikan per huruf). heroRole dipakai untuk judul tab browser.
+  # Nama di hero beranda (dianimasikan per huruf). description dan heroRole ada di [languages.*.params] di atas.
   heroName = "Moch Ilham Abdillah"
   # Foto di depan nama. Taruh file di static/images/ lalu isi, misalnya "images/foto.jpg"
   heroPhoto = "images/fotoku.png"
@@ -25,32 +42,9 @@ title = "Ilham"
   showLogoText = true
   # Ikon di tab browser (favicon). Gambar persegi, misalnya "images/favicon.png" (kosong = ikon gelombang bawaan)
   favicon = "images/Logo porto.png"
-  heroRole = "Portofolio"
   cvFile = "cv.pdf"
   # Tautan sosial (kosongkan untuk menyembunyikan)
   github = "https://github.com/Xionicarus19"
   linkedin = ""
   instagram = ""
   email = "mchilhama@gmail.com"
-
-[menu]
-  [[menu.main]]
-    name = "Projects"
-    pageRef = "projects"
-    weight = 1
-  [[menu.main]]
-    name = "Experience"
-    pageRef = "experience"
-    weight = 2
-  [[menu.main]]
-    name = "About"
-    pageRef = "about"
-    weight = 3
-  [[menu.main]]
-    name = "Blog"
-    pageRef = "blog"
-    weight = 4
-  [[menu.main]]
-    name = "Contact"
-    pageRef = "contact"
-    weight = 5

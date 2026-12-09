@@ -14,10 +14,3 @@ Tidy, consistent data management and entry, ready for analysis.
 
 - Survey data management
 - Biological Opus Fair (BOF) publication database
-
-## Details (to be added)
-
-- **Data type:** [add]
-- **Volume:** [add]
-- **Tools:** [add, e.g. Excel / Google Sheets]
-- **Results:** [add]

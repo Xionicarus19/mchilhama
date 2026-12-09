@@ -7,27 +7,29 @@
 <link rel="stylesheet" href="{{ "css/home-sections.css" | relURL }}">
 
 {{/* ===================== KEAHLIAN (slider) ===================== */}}
-{{ with site.Data.skills.items }}
+{{ $L := printf "%s" (i18n "lang") }}
+{{ $D := index site.Data $L }}
+{{ with $D.skills.items }}
 <section class="hs" id="keahlian" aria-labelledby="hs-skills-title">
   <div class="wrap">
     <div class="skills">
       <div class="hs-head">
         <div>
-          <p class="hs-kicker">Skills</p>
-          <h2 class="hs-title" id="hs-skills-title">Skills I <span>Bring</span></h2>
+          <p class="hs-kicker">{{ i18n "skills_kicker" }}</p>
+          <h2 class="hs-title" id="hs-skills-title">{{ i18n "skills_title_a" }} <span>{{ i18n "skills_title_b" }}</span></h2>
         </div>
-        <div class="skills__controls" aria-label="Skills slider navigation">
-          <button type="button" class="skills__btn" data-skills-prev aria-label="Slide left">
+        <div class="skills__controls" aria-label="{{ i18n "skills_nav_aria" }}">
+          <button type="button" class="skills__btn" data-skills-prev aria-label="{{ i18n "slide_left" }}">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
           </button>
-          <button type="button" class="skills__btn" data-skills-next aria-label="Slide right">
+          <button type="button" class="skills__btn" data-skills-next aria-label="{{ i18n "slide_right" }}">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
           </button>
         </div>
       </div>
 
       <div class="skills-slider" data-skills-slider>
-        <div class="skills-track" tabindex="0" role="list" aria-label="Skills list">
+        <div class="skills-track" tabindex="0" role="list" aria-label="{{ i18n "skills_list_aria" }}">
           {{ range . }}
           <article class="skill-card" role="listitem">
             <span class="skill-card__icon" aria-hidden="true">{{ partial "icon.html" .icon }}</span>
@@ -36,7 +38,7 @@
           </article>
           {{ end }}
         </div>
-        <div class="skills-dots" data-skills-dots role="tablist" aria-label="Skills pages"></div>
+        <div class="skills-dots" data-skills-dots role="tablist" aria-label="{{ i18n "skills_pages_aria" }}"></div>
       </div>
     </div>
   </div>
@@ -44,15 +46,15 @@
 {{ end }}
 
 {{/* ===================== PROYEK PILIHAN ===================== */}}
-{{ with site.Data.featured.items }}
+{{ with $D.featured.items }}
 <section class="hs" id="proyek" aria-labelledby="hs-proj-title">
   <div class="wrap">
     <div class="hs-head">
       <div>
-        <p class="hs-kicker">Featured Projects</p>
-        <h2 class="hs-title" id="hs-proj-title">Work I've <span>Done</span></h2>
+        <p class="hs-kicker">{{ i18n "featured_kicker" }}</p>
+        <h2 class="hs-title" id="hs-proj-title">{{ i18n "featured_title_a" }} <span>{{ i18n "featured_title_b" }}</span></h2>
       </div>
-      <a class="hs-link" href="{{ "projects/" | relURL }}">View All Projects <span aria-hidden="true">&rarr;</span></a>
+      <a class="hs-link" href="{{ "projects/" | relLangURL }}">{{ i18n "view_all_projects" }} <span aria-hidden="true">&rarr;</span></a>
     </div>
 
     <div class="proj-grid">
@@ -65,7 +67,7 @@
         <div class="proj-body">
           <div class="proj-top">
             <span class="proj-icon" aria-hidden="true">{{ partial "icon.html" .icon }}</span>
-            <h3 class="proj-title">{{ with .link }}<a href="{{ . | relURL }}">{{ $title }}</a>{{ else }}{{ $title }}{{ end }}</h3>
+            <h3 class="proj-title">{{ with .link }}<a href="{{ . | relLangURL }}">{{ $title }}</a>{{ else }}{{ $title }}{{ end }}</h3>
           </div>
           {{ if or .role .org }}
           <p class="proj-role">{{ with .role }}<span>{{ . }}</span>{{ end }}{{ if and .role .org }}<i aria-hidden="true">|</i>{{ end }}{{ with .org }}<span>{{ . }}</span>{{ end }}</p>
@@ -85,17 +87,17 @@
 {{ end }}
 
 {{/* ===================== RIWAYAT PERJALANAN + PENELITIAN TERBARU ===================== */}}
-{{ $timeline := site.Data.timeline.items }}
+{{ $timeline := $D.timeline.items }}
 {{/* Urutkan publikasi dari tahun terbaru; yang tampil di beranda = tahun paling baru */}}
-{{ $pubs := sort site.Data.publications.items "year" "desc" }}
+{{ $pubs := sort $D.publications.items "year" "desc" }}
 {{ if or $timeline $pubs }}
-<section class="hs" id="pengalaman" aria-label="Experience, education, and publications">
+<section class="hs" id="pengalaman" aria-label="{{ i18n "journey_aria" }}">
   <div class="wrap">
     <div class="xp-grid">
       {{ with $timeline }}
       <div class="xp-col">
-        <p class="hs-kicker">Experience &amp; Education</p>
-        <h2 class="hs-title hs-title--lg">My Journey</h2>
+        <p class="hs-kicker">{{ i18n "journey_kicker" }}</p>
+        <h2 class="hs-title hs-title--lg">{{ i18n "journey_title" }}</h2>
         <ol class="tl">
           {{ range . }}
           <li>
@@ -113,8 +115,8 @@
 
       {{ with $pubs }}{{ with index . 0 }}
       <div class="pub">
-        <p class="hs-kicker">Publications</p>
-        <h2 class="hs-title hs-title--md">Latest Research</h2>
+        <p class="hs-kicker">{{ i18n "pub_kicker" }}</p>
+        <h2 class="hs-title hs-title--md">{{ i18n "pub_title" }}</h2>
         <div class="pub-inner">
           <div class="pub-media{{ if not .image }} is-empty{{ end }}">
             {{ with .image }}<img src="{{ . | relURL }}" alt="" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-empty');this.remove()">{{ end }}
@@ -126,7 +128,7 @@
             {{ end }}
             {{ with .desc }}<p class="pub-desc">{{ . }}</p>{{ end }}
             {{ with .link }}
-            <a class="hs-btn" href="{{ . | relURL }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener"{{ end }}>Read More <span aria-hidden="true">&rarr;</span></a>
+            <a class="hs-btn" href="{{ . | relURL }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener"{{ end }}>{{ i18n "read_more" }} <span aria-hidden="true">&rarr;</span></a>
             {{ end }}
           </div>
         </div>

@@ -7,13 +7,13 @@
 {{ define "main" }}
 {{- $repo := site.Params.githubRepo | default "Xionicarus19/mchilhama" -}}
 {{- $branch := site.Params.githubBranch | default "main" -}}
-{{- $months := slice "January" "February" "March" "April" "May" "June" "July" "August" "September" "October" "November" "December" -}}
+{{- $months := split (i18n "months_long") "," -}}
 {{- $posts := .Pages.ByDate.Reverse -}}
 
 {{- $cats := slice -}}
 {{- $counts := dict -}}
 {{- range $posts -}}
-  {{- $c := index (.Params.categories | default (slice "General")) 0 -}}
+  {{- $c := index (.Params.categories | default (slice (i18n "bl_general"))) 0 -}}
   {{- if not (in $cats $c) }}{{ $cats = $cats | append $c }}{{ end -}}
   {{- $counts = merge $counts (dict $c (add 1 (index $counts $c | default 0))) -}}
 {{- end -}}
@@ -36,11 +36,11 @@
 <section class="bl">
   <div class="wrap">
     <div class="bl-toolbar">
-      <ul class="bl-chips" data-bl-filter aria-label="Filter by category">
-        <li><button type="button" class="bl-chip" data-filter="all" aria-pressed="true">All</button></li>
+      <ul class="bl-chips" data-bl-filter aria-label="{{ i18n "bl_filter_aria" }}">
+        <li><button type="button" class="bl-chip" data-filter="all" aria-pressed="true">{{ i18n "all_word" }}</button></li>
         {{ range $cats }}<li><button type="button" class="bl-chip" data-filter="{{ . | urlize }}" aria-pressed="false">{{ . }}</button></li>{{ end }}
       </ul>
-      <label class="bl-search"><span class="bl-search__ico" aria-hidden="true">{{ partial "icon.html" "search" }}</span><input type="search" data-bl-search placeholder="Search articles..." aria-label="Search articles"></label>
+      <label class="bl-search"><span class="bl-search__ico" aria-hidden="true">{{ partial "icon.html" "search" }}</span><input type="search" data-bl-search placeholder="{{ i18n "bl_search" }}" aria-label="{{ i18n "bl_search_aria" }}"></label>
       <div class="bl-admin" data-bl-admin hidden>
         <button type="button" class="bl-addbtn" data-bl-open><span aria-hidden="true">{{ partial "icon.html" "plus" }}</span>Write New Article</button>
       </div>
@@ -51,7 +51,7 @@
         {{ if $posts }}
         <div class="bl-grid" data-bl-grid>
           {{ range $posts }}
-          {{ $cat := index (.Params.categories | default (slice "General")) 0 }}
+          {{ $cat := index (.Params.categories | default (slice (i18n "bl_general"))) 0 }}
           <article class="bl-card" data-cat="{{ $cat | urlize }}" data-text="{{ printf "%s %s" .Title (.Summary | plainify) | lower }}">
             <div class="bl-media{{ if not .Params.image }} is-empty{{ end }}">
               {{ with .Params.image }}<img src="{{ . | relURL }}" alt="" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-empty');this.remove()">{{ end }}
@@ -63,8 +63,8 @@
               <p class="bl-desc">{{ .Params.summary | default (.Summary | plainify) | truncate 170 }}</p>
               <div class="bl-foot">
                 <span class="bl-meta"><span class="bl-ico" aria-hidden="true">{{ partial "icon.html" "calendar" }}</span>{{ .Date.Format "2" }} {{ index $months (sub (int (.Date.Format "1")) 1) }} {{ .Date.Year }}</span>
-                <span class="bl-meta"><span class="bl-ico" aria-hidden="true">{{ partial "icon.html" "clock" }}</span>{{ math.Max 1 .ReadingTime }} min read</span>
-                <span class="bl-more">Read more <span aria-hidden="true">&rarr;</span></span>
+                <span class="bl-meta"><span class="bl-ico" aria-hidden="true">{{ partial "icon.html" "clock" }}</span>{{ math.Max 1 .ReadingTime }} {{ i18n "bl_min_read" }}</span>
+                <span class="bl-more">{{ i18n "bl_read_more" }} <span aria-hidden="true">&rarr;</span></span>
               </div>
             </div>
           </article>
@@ -76,16 +76,16 @@
             <button type="button" class="bl-addbtn" data-bl-open><span aria-hidden="true">{{ partial "icon.html" "plus" }}</span>Start</button>
           </div>
         </div>
-        <p class="bl-none" data-bl-none hidden>No matching articles.</p>
+        <p class="bl-none" data-bl-none hidden>{{ i18n "bl_no_match" }}</p>
         {{ else }}
-        <p class="bl-none">No articles yet. Create a file in <code>content/blog/</code>.</p>
+        <p class="bl-none">{{ i18n "bl_empty" }}</p>
         {{ end }}
       </div>
 
       <aside class="bl-side">
         {{ if $cats }}
         <section class="bl-box">
-          <h2 class="bl-box__h"><span class="bl-ico" aria-hidden="true">{{ partial "icon.html" "kanban" }}</span>Categories</h2>
+          <h2 class="bl-box__h"><span class="bl-ico" aria-hidden="true">{{ partial "icon.html" "kanban" }}</span>{{ i18n "bl_categories" }}</h2>
           <ul class="bl-catlist">
             {{ range $cats }}<li><button type="button" data-filter="{{ . | urlize }}"><i aria-hidden="true"></i><span>{{ . }}</span><b>{{ index $counts . }}</b></button></li>{{ end }}
           </ul>
@@ -94,7 +94,7 @@
 
         {{ if $posts }}
         <section class="bl-box">
-          <h2 class="bl-box__h"><span class="bl-ico" aria-hidden="true">{{ partial "icon.html" "clock" }}</span>Recent Articles</h2>
+          <h2 class="bl-box__h"><span class="bl-ico" aria-hidden="true">{{ partial "icon.html" "clock" }}</span>{{ i18n "bl_recent" }}</h2>
           <ul class="bl-recent">
             {{ range first 3 $posts }}
             <li>
@@ -110,11 +110,11 @@
 
         {{ if or site.Params.newsletterAction site.Params.email }}
         <section class="bl-box">
-          <h2 class="bl-box__h"><span class="bl-ico" aria-hidden="true">{{ partial "icon.html" "mail" }}</span>Subscribe for Updates</h2>
-          <p class="bl-box__p">Get the latest articles delivered to your email.</p>
+          <h2 class="bl-box__h"><span class="bl-ico" aria-hidden="true">{{ partial "icon.html" "mail" }}</span>{{ i18n "bl_subscribe" }}</h2>
+          <p class="bl-box__p">{{ i18n "bl_subscribe_text" }}</p>
           <form class="bl-sub" data-bl-sub data-mailto="{{ site.Params.email }}"{{ with site.Params.newsletterAction }} action="{{ . }}" method="post" target="_blank"{{ end }}>
-            <input type="email" name="email" required placeholder="Enter your email" aria-label="Email">
-            <button type="submit">Subscribe</button>
+            <input type="email" name="email" required placeholder="{{ i18n "bl_email" }}" aria-label="Email">
+            <button type="submit">{{ i18n "bl_subscribe_btn" }}</button>
           </form>
         </section>
         {{ end }}

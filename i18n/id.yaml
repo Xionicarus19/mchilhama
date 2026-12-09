@@ -1,0 +1,228 @@
+- id: lang
+  translation: "id"
+
+- id: lang_short
+  translation: "EN"
+
+- id: lang_title
+  translation: "English"
+
+- id: nav_menu
+  translation: "Buka menu"
+
+- id: nav_aria
+  translation: "Navigasi utama"
+
+- id: nav_home
+  translation: "Beranda"
+
+- id: nav_projects
+  translation: "Karya"
+
+- id: nav_experience
+  translation: "Pengalaman"
+
+- id: nav_about
+  translation: "Tentang"
+
+- id: nav_blog
+  translation: "Blog"
+
+- id: nav_contact
+  translation: "Kontak"
+
+- id: skills_kicker
+  translation: "Keahlian"
+
+- id: skills_title_a
+  translation: "Keahlian yang Saya"
+
+- id: skills_title_b
+  translation: "Kuasai"
+
+- id: skills_nav_aria
+  translation: "Navigasi slide keahlian"
+
+- id: slide_left
+  translation: "Geser ke kiri"
+
+- id: slide_right
+  translation: "Geser ke kanan"
+
+- id: skills_list_aria
+  translation: "Daftar keahlian"
+
+- id: skills_pages_aria
+  translation: "Halaman keahlian"
+
+- id: featured_kicker
+  translation: "Proyek Pilihan"
+
+- id: featured_title_a
+  translation: "Karya yang Pernah"
+
+- id: featured_title_b
+  translation: "Saya Kerjakan"
+
+- id: view_all_projects
+  translation: "Lihat Semua Proyek"
+
+- id: journey_aria
+  translation: "Pengalaman, pendidikan, dan publikasi"
+
+- id: journey_kicker
+  translation: "Pengalaman & Pendidikan"
+
+- id: journey_title
+  translation: "Riwayat Perjalanan"
+
+- id: pub_kicker
+  translation: "Publikasi"
+
+- id: pub_title
+  translation: "Penelitian Terbaru"
+
+- id: read_more
+  translation: "Baca Selengkapnya"
+
+- id: contact_kicker
+  translation: "Hubungi Saya"
+
+- id: contact_title
+  translation: "Mari Berkolaborasi"
+
+- id: contact_text
+  translation: "Saya terbuka untuk peluang kerja, penelitian, maupun proyek yang selaras dengan bidang keahlian dan minat saya."
+
+- id: contact_btn
+  translation: "Hubungi Saya"
+
+- id: rights
+  translation: "Hak cipta dilindungi."
+
+- id: photo_of
+  translation: "Foto"
+
+- id: photo_placeholder
+  translation: "Tempat foto"
+
+- id: latest_posts
+  translation: "Tulisan terbaru"
+
+- id: read_word
+  translation: "Baca"
+
+- id: view_word
+  translation: "Lihat"
+
+- id: social_aria
+  translation: "Tautan sosial"
+
+- id: breadcrumb_home
+  translation: "Beranda"
+
+- id: about_me
+  translation: "Tentang Saya"
+
+- id: about_skills
+  translation: "Keahlian"
+
+- id: certs_latest
+  translation: "Sertifikat Terbaru"
+
+- id: view_credential
+  translation: "Lihat kredensial"
+
+- id: view_all_certs
+  translation: "Lihat semua sertifikat"
+
+- id: download_cv
+  translation: "Unduh CV"
+
+- id: months_short
+  translation: "Jan,Feb,Mar,Apr,Mei,Jun,Jul,Agu,Sep,Okt,Nov,Des"
+
+- id: months_long
+  translation: "Januari,Februari,Maret,April,Mei,Juni,Juli,Agustus,September,Oktober,November,Desember"
+
+- id: experience_default
+  translation: "Pengalaman"
+
+- id: present
+  translation: "Sekarang"
+
+- id: yr
+  translation: "thn"
+
+- id: mo
+  translation: "bln"
+
+- id: see_more
+  translation: "selengkapnya"
+
+- id: and_word
+  translation: "dan"
+
+- id: skills_word
+  translation: "keahlian"
+
+- id: portfolio_kicker
+  translation: "Portofolio"
+
+- id: pj_heading
+  translation: "Karya & Proyek"
+
+- id: pj_lead
+  translation: "Beberapa proyek dan pengalaman yang pernah saya kerjakan dalam bidang lingkungan, penelitian, dan digital marketing."
+
+- id: pj_filter_aria
+  translation: "Filter kategori proyek"
+
+- id: all_word
+  translation: "Semua"
+
+- id: view_details
+  translation: "Lihat Detail"
+
+- id: bl_general
+  translation: "Umum"
+
+- id: bl_filter_aria
+  translation: "Filter kategori"
+
+- id: bl_search
+  translation: "Cari artikel..."
+
+- id: bl_search_aria
+  translation: "Cari artikel"
+
+- id: bl_min_read
+  translation: "menit baca"
+
+- id: bl_read_more
+  translation: "Baca selengkapnya"
+
+- id: bl_no_match
+  translation: "Tidak ada artikel yang cocok."
+
+- id: bl_empty
+  translation: "Artikel segera hadir."
+
+- id: bl_categories
+  translation: "Kategori"
+
+- id: bl_recent
+  translation: "Artikel Terbaru"
+
+- id: bl_subscribe
+  translation: "Berlangganan Update"
+
+- id: bl_subscribe_text
+  translation: "Dapatkan artikel terbaru langsung ke email Anda."
+
+- id: bl_email
+  translation: "Masukkan email Anda"
+
+- id: bl_subscribe_btn
+  translation: "Berlangganan"
+

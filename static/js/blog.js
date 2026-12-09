@@ -63,7 +63,7 @@
       e.preventDefault();
       if (!to) return;
       location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Berlangganan update blog') +
-        '&body=' + encodeURIComponent('Please add this email to the blog update list: ' + f.elements.email.value);
+        '&body=' + encodeURIComponent(((document.documentElement.lang === 'id') ? 'Mohon tambahkan email ini ke daftar update blog: ' : 'Please add this email to the blog update list: ') + f.elements.email.value);
     });
   }
 

@@ -10,12 +10,14 @@ summary: "Practicum module writing, lab session mentoring, specimen identificati
 
 ## Overview
 
-(Add the background and goals of this project.)
+Laboratory assistance across six courses: Plant Systematics, Ecology 1 and 2, and Marine Biology Oceanography.
 
 ## My Role
 
-(Add your tasks and responsibilities in this project.)
+- Wrote practicum modules
+- Mentored students during lab sessions
+- Identified specimens and guided scientific report writing
 
 ## Results
 
-(Add the results or achievements you can show.)
+- Mentored 90+ students as a lab assistant

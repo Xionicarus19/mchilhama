@@ -1,6 +1,6 @@
 +++
 date = '2026-10-09T10:41:22+07:00'
-draft = false
+draft = true
 title = 'First Project'
 +++
 

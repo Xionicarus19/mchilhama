@@ -23,7 +23,7 @@
       if (!over) d.classList.remove('is-clamped');
       btn.addEventListener('click', function () {
         var open = d.classList.toggle('is-clamped') === false;
-        btn.textContent = open ? 'see less' : 'see more';
+        btn.textContent = open ? ((document.documentElement.lang === 'id') ? 'lebih sedikit' : 'see less') : ((document.documentElement.lang === 'id') ? 'selengkapnya' : 'see more');
       });
     });
   }

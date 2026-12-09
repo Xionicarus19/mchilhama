@@ -14,8 +14,8 @@
       <a class="card" href="{{ .RelPermalink }}">
         <h3>{{ .Title }}</h3>
         {{ if .Summary }}<p>{{ .Summary | plainify }}</p>{{ end }}
-        {{ if not .Date.IsZero }}<p class="muted">{{ time.Format "2 January 2006" .Date }}</p>{{ end }}
-        <span class="more">View &rarr;</span>
+        {{ if not .Date.IsZero }}<p class="muted">{{ partial "fmtdate.html" .Date }}</p>{{ end }}
+        <span class="more">{{ i18n "view_word" }} &rarr;</span>
       </a>
       {{ end }}
     </div>

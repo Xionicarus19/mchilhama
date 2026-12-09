@@ -1,0 +1,12 @@
+# Contact section on the home page (all optional, defaults provided).
+# LinkedIn / Email / GitHub / Instagram entries come from hugo.toml ([params] linkedin, email, github, instagram).
+# Anything left empty in hugo.toml is not shown.
+kicker: "Get in Touch"
+title: "Let's Collaborate"
+text: "I'm open to job opportunities, research, and projects that match my expertise and interests."
+button: "Contact Me"
+button_link: "contact/"
+# Background photo (put it in static/images/). Empty = blue gradient. A wide, dark photo works best, e.g. misty forest 1920x700.
+background: "images/latar-kontak.jpg"
+# Text on the right side of the footer
+tagline: ["Nature", "Data", "Better Future"]
